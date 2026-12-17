@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Madrasa Management System</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/css/common.css">
+  <link rel="stylesheet" href="/css/pages/login.css">
+</head>
+<body>
+
+    <!-- Background Shapes -->
+    <div class="bg-shape-1"></div>
+    <div class="bg-shape-2"></div>
+
+    <!-- Install App Button -->
+    <a href="#" class="install-app-btn">
+        <i class="fa-solid fa-download"></i> Install App
+    </a>
+
+    <!-- Main Login Card -->
+    <div class="login-container">
+        
+        <!-- Logo & Title -->
+        <div class="logo-section">
+            <div class="logo-img">
+                <!-- Custom Icon to match the image's emblem -->
+                <i class="fa-solid fa-mosque"></i>
+            </div>
+            <h1>Login</h1>
+            <p>Madrasa Management System</p>
+        </div>
+
+        <!-- Login Form -->
+        <form action="#">
+            
+            <!-- Username -->
+            <div class="form-group">
+                <label>User ID / Username</label>
+                <div class="input-wrapper">
+                    <i class="fa-solid fa-user input-icon"></i>
+                    <input type="text" class="form-control" value="admin" placeholder="admin">
+                </div>
+            </div>
+
+            <!-- Password -->
+            <div class="form-group">
+                <label>Password</label>
+                <div class="input-wrapper">
+                    <i class="fa-solid fa-lock input-icon"></i>
+                    <input type="password" class="form-control" value="admin" placeholder="admin">
+                    <i class="fa-regular fa-eye-slash input-icon right toggle-password" style="cursor:pointer"></i>
+                </div>
+            </div>
+
+            <!-- Options -->
+            <div class="options-row">
+                <label class="remember-me">
+                    <input type="checkbox"> Remember Username
+                </label>
+                <a href="#" class="qr-login"><i class="fa-solid fa-qrcode"></i> QR Code Login</a>
+            </div>
+
+            <!-- Login Button -->
+            <button type="submit" class="btn-login">
+                Enter <i class="fa-solid fa-arrow-right-to-bracket"></i>
+            </button>
+
+        </form>
+
+        <!-- Register Links -->
+        <a href="#" class="register-link">
+            <i class="fa-solid fa-user-plus"></i> Register New Madrasa
+        </a>
+
+        <div class="bottom-text">
+            রিসেলার হতে চান? <a href="#">Reseller Login</a> | <a href="#">প্যাকেজ কিনুন</a>
+        </div>
+
+        <!-- Card Footer Links -->
+        <div class="card-footer">
+            <a href="#"><i class="fa-solid fa-house"></i> Home</a>
+            <a href="#"><i class="fa-brands fa-android"></i> Android App</a>
+            <a href="#"><i class="fa-brands fa-youtube" style="color: #ff0000;"></i> Video</a>
+        </div>
+
+    </div>
+
+  <script src="/js/common.js" defer></script>
+</body>
+</html>

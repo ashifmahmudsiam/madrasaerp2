@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>শিক্ষার্থী হাজিরা/তালিকা - আবিস্কুল</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts for Bengali -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/common.css">
+  <link rel="stylesheet" href="/css/pages/page-765a2246.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div>
+                <h2>আবিস্কুল</h2>
+                <p>Admin Panel</p>
+            </div>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-house"></i> ড্যাশবোর্ড</div></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-user-graduate"></i> শিক্ষার্থী একাডেমি</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <div class="nav-group">
+                <a href="#" class="nav-sub-item">ভর্তি তথ্য</a>
+                <a href="#" class="nav-sub-item active">শিক্ষার্থী তালিকা</a>
+                <a href="#" class="nav-sub-item">শিক্ষার্থী প্রোফাইল</a>
+                <a href="#" class="nav-sub-item">অভিভাবক তথ্য</a>
+            </div>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-chart-pie"></i> একাডেমি</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-book-open"></i> পাঠ্যক্রম</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-clipboard-list"></i> পরীক্ষা</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-calendar-check"></i> ছুটির দিন</div></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-users"></i> অভিভাবক</div></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-gear"></i> সেটিংস</div></a>
+            
+            <a href="#" class="nav-item" style="margin-top: 10px;"><div class="left-part"><i class="fa-solid fa-chart-line"></i> রিপোর্ট ও এনালিটিক্স</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-money-bill-wave"></i> ফি ও পেমেন্ট</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-file-invoice"></i> একাউন্টিং</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-box"></i> ইনভেন্টরি</div> <i class="fa-solid fa-chevron-down"></i></a>
+
+            <div style="margin-top: 15px;">
+                <a href="#" class="btn-sidebar-action btn-yellow"><i class="fa-solid fa-bolt"></i> নতুন ফি</a>
+                <a href="#" class="btn-sidebar-action btn-red"><i class="fa-solid fa-power-off"></i> লগআউট</a>
+            </div>
+        </nav>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+        
+        <!-- Top Navbar -->
+        <header class="top-navbar">
+            <h1>আবিস্কুল হাজিরা ড্যাশবোর্ড</h1>
+            <div class="top-actions">
+                <button class="icon-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="icon-btn"><i class="fa-regular fa-bell"></i></button>
+                <div class="profile-pill">
+                    <i class="fa-regular fa-circle-user"></i> বাবুল হোসেন
+                </div>
+            </div>
+        </header>
+
+        <!-- Content -->
+        <div class="content-area">
+            
+            <!-- Page Header -->
+            <div class="page-header">
+                <div>
+                    <div class="header-badges">
+                        <span class="badge-light"><i class="fa-solid fa-users"></i> শিক্ষার্থী তালিকা</span>
+                        <span class="badge-yellow">Beta</span>
+                    </div>
+                    <h2><i class="fa-solid fa-users-gear"></i> শিক্ষার্থী হাজিরা/তালিকা</h2>
+                    <p>শিক্ষার্থীদের তথ্য, হাজিরা এবং একাডেমিক স্ট্যাটাস</p>
+                </div>
+                <div class="header-buttons">
+                    <button class="btn btn-outline-white"><i class="fa-solid fa-rotate-right"></i> রিফ্রেশ</button>
+                    <button class="btn btn-outline-white"><i class="fa-solid fa-gear"></i> শিক্ষার্থী সেটিংস</button>
+                    <button class="btn btn-white"><i class="fa-solid fa-download"></i> ডাউনলোড করুন</button>
+                    <button class="btn btn-warning"><i class="fa-solid fa-plus"></i> নতুন শিক্ষার্থী যোগ করুন</button>
+                </div>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon green"><i class="fa-solid fa-users"></i></div>
+                    <div class="stat-info">
+                        <p>মোট শিক্ষার্থী</p>
+                        <h3>১০১</h3>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon blue"><i class="fa-solid fa-user-check"></i></div>
+                    <div class="stat-info">
+                        <p>উপস্থিতি</p>
+                        <h3>০</h3>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon purple"><i class="fa-solid fa-user-xmark"></i></div>
+                    <div class="stat-info">
+                        <p>অনুপস্থিত</p>
+                        <h3>০</h3>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon yellow"><i class="fa-solid fa-money-bill-wave"></i></div>
+                    <div class="stat-info">
+                        <p>বাকি পরিশোধ</p>
+                        <h3>০/০</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filter Section -->
+            <div class="filter-section">
+                <div class="filter-group">
+                    <label><i class="fa-solid fa-layer-group"></i> শ্রেণি</label>
+                    <select>
+                        <option>সকল শ্রেণি (প্রথম)</option>
+                        <option>প্রথম</option>
+                        <option>দ্বিতীয়</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label><i class="fa-solid fa-filter"></i> ফি</label>
+                    <select>
+                        <option>সকল ফি</option>
+                        <option>বাকি</option>
+                        <option>পরিশোধিত</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label><i class="fa-solid fa-magnifying-glass"></i> খুঁজুন (নাম, মোবাইল, আইডি বা রোল)</label>
+                    <input type="text" placeholder="নাম, মোবাইল, আইডি বা রোল টাইপ করুন...">
+                </div>
+                <div class="filter-buttons">
+                    <button class="btn-search"><i class="fa-solid fa-search"></i> সার্চ</button>
+                    <button class="btn-reset"><i class="fa-solid fa-rotate-left"></i></button>
+                </div>
+            </div>
+
+            <!-- Table -->
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>রোল</th>
+                            <th>শিক্ষার্থী আইডি</th>
+                            <th>শ্রেণি</th>
+                            <th>শিক্ষার্থী নাম</th>
+                            <th>পিতার নাম</th>
+                            <th>ফি</th>
+                            <th>রোল</th>
+                            <th>মোবাইল নাম্বার</th>
+                            <th>একশন</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Row 1 -->
+                        <tr>
+                            <td>১</td>
+                            <td>১</td>
+                            <td>
+                                <div class="student-info">
+                                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div>
+                                        <span class="student-name">MDSAK1234</span>
+                                        <span class="student-id">রোল: ১</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="badge-pill green">১</span></td>
+                            <td>মিজানুর রহমান</td>
+                            <td>মোজাম্মেল হোসেন</td>
+                            <td><span class="badge-pill blue">মাসিক ফি পরিশোধ করা হয়নি</span></td>
+                            <td>-</td>
+                            <td><span class="phone"><i class="fa-solid fa-phone"></i> ০১৭০৫২৫৬৭৫৭</span></td>
+                            <td>
+                                <div class="action-btns">
+                                    <button class="btn-icon blue"><i class="fa-solid fa-eye"></i></button>
+                                    <button class="btn-icon yellow"><i class="fa-solid fa-pen"></i></button>
+                                    <button class="btn-icon green"><i class="fa-solid fa-money-bill-wave"></i></button>
+                                    <button class="btn-icon dark"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- Row 2 -->
+                        <tr>
+                            <td>২</td>
+                            <td>১</td>
+                            <td>
+                                <div class="student-info">
+                                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div>
+                                        <span class="student-name">MDSAK1235</span>
+                                        <span class="student-id">রোল: ২</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="badge-pill green">১</span></td>
+                            <td>মোহাম্মদ হাসান</td>
+                            <td>রফিকুল ইসলাম</td>
+                            <td><span class="badge-pill blue">মাসিক ফি পরিশোধ করা হয়নি</span></td>
+                            <td>-</td>
+                            <td><span class="phone"><i class="fa-solid fa-phone"></i> ০১৭০৫২৫৬৭৫৭</span></td>
+                            <td>
+                                <div class="action-btns">
+                                    <button class="btn-icon blue"><i class="fa-solid fa-eye"></i></button>
+                                    <button class="btn-icon yellow"><i class="fa-solid fa-pen"></i></button>
+                                    <button class="btn-icon green"><i class="fa-solid fa-money-bill-wave"></i></button>
+                                    <button class="btn-icon dark"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- Row 3 -->
+                        <tr>
+                            <td>৩</td>
+                            <td>১</td>
+                            <td>
+                                <div class="student-info">
+                                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div>
+                                        <span class="student-name">MDSAK1236</span>
+                                        <span class="student-id">রোল: ৩</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="badge-pill green">১</span></td>
+                            <td>রাকিব হাসান</td>
+                            <td>আব্দুল করিম</td>
+                            <td><span class="badge-pill blue">মাসিক ফি পরিশোধ করা হয়নি</span></td>
+                            <td>-</td>
+                            <td><span class="phone"><i class="fa-solid fa-phone"></i> ০১৭০৫২৫৬৭৫৭</span></td>
+                            <td>
+                                <div class="action-btns">
+                                    <button class="btn-icon blue"><i class="fa-solid fa-eye"></i></button>
+                                    <button class="btn-icon yellow"><i class="fa-solid fa-pen"></i></button>
+                                    <button class="btn-icon green"><i class="fa-solid fa-money-bill-wave"></i></button>
+                                    <button class="btn-icon dark"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- Row 4 -->
+                        <tr>
+                            <td>৪</td>
+                            <td>১</td>
+                            <td>
+                                <div class="student-info">
+                                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div>
+                                        <span class="student-name">MDSAK1237</span>
+                                        <span class="student-id">রোল: ৪</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="badge-pill green">১</span></td>
+                            <td>নাহিদ ইসলাম</td>
+                            <td>শাহাদাত হোসেন</td>
+                            <td><span class="badge-pill blue">মাসিক ফি পরিশোধ করা হয়নি</span></td>
+                            <td>-</td>
+                            <td><span class="phone"><i class="fa-solid fa-phone"></i> ০১৭০৫২৫৬৭৫৭</span></td>
+                            <td>
+                                <div class="action-btns">
+                                    <button class="btn-icon blue"><i class="fa-solid fa-eye"></i></button>
+                                    <button class="btn-icon yellow"><i class="fa-solid fa-pen"></i></button>
+                                    <button class="btn-icon green"><i class="fa-solid fa-money-bill-wave"></i></button>
+                                    <button class="btn-icon dark"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- Row 5 -->
+                        <tr>
+                            <td>৫</td>
+                            <td>১</td>
+                            <td>
+                                <div class="student-info">
+                                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div>
+                                        <span class="student-name">MDSAK1238</span>
+                                        <span class="student-id">রোল: ৫</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="badge-pill green">১</span></td>
+                            <td>সাকিব হাসান</td>
+                            <td>মোঃ জসিম উদ্দিন</td>
+                            <td><span class="badge-pill blue">মাসিক ফি পরিশোধ করা হয়নি</span></td>
+                            <td>-</td>
+                            <td><span class="phone"><i class="fa-solid fa-phone"></i> ০১৭০৫২৫৬৭৫৭</span></td>
+                            <td>
+                                <div class="action-btns">
+                                    <button class="btn-icon blue"><i class="fa-solid fa-eye"></i></button>
+                                    <button class="btn-icon yellow"><i class="fa-solid fa-pen"></i></button>
+                                    <button class="btn-icon green"><i class="fa-solid fa-money-bill-wave"></i></button>
+                                    <button class="btn-icon dark"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- Row 6 -->
+                        <tr>
+                            <td>৬</td>
+                            <td>১</td>
+                            <td>
+                                <div class="student-info">
+                                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div>
+                                        <span class="student-name">MDSAK1239</span>
+                                        <span class="student-id">রোল: ৬</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="badge-pill green">১</span></td>
+                            <td>রাফি আহমেদ</td>
+                            <td>আব্দুল্লাহ</td>
+                            <td><span class="badge-pill blue">মাসিক ফি পরিশোধ করা হয়নি</span></td>
+                            <td>-</td>
+                            <td><span class="phone"><i class="fa-solid fa-phone"></i> ০১৭০৫২৫৬৭৫৭</span></td>
+                            <td>
+                                <div class="action-btns">
+                                    <button class="btn-icon blue"><i class="fa-solid fa-eye"></i></button>
+                                    <button class="btn-icon yellow"><i class="fa-solid fa-pen"></i></button>
+                                    <button class="btn-icon green"><i class="fa-solid fa-money-bill-wave"></i></button>
+                                    <button class="btn-icon dark"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- Row 7 -->
+                        <tr>
+                            <td>৭</td>
+                            <td>১</td>
+                            <td>
+                                <div class="student-info">
+                                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div>
+                                        <span class="student-name">MDSAK1240</span>
+                                        <span class="student-id">রোল: ৭</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td><span class="badge-pill green">১</span></td>
+                            <td>সাব্বির রহমান</td>
+                            <td>মোঃ রফিক</td>
+                            <td><span class="badge-pill blue">মাসিক ফি পরিশোধ করা হয়নি</span></td>
+                            <td>-</td>
+                            <td><span class="phone"><i class="fa-solid fa-phone"></i> ০১৭০৫২৫৬৭৫৭</span></td>
+                            <td>
+                                <div class="action-btns">
+                                    <button class="btn-icon blue"><i class="fa-solid fa-eye"></i></button>
+                                    <button class="btn-icon yellow"><i class="fa-solid fa-pen"></i></button>
+                                    <button class="btn-icon green"><i class="fa-solid fa-money-bill-wave"></i></button>
+                                    <button class="btn-icon dark"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- ফুটার সেকশন (নতুন যোগ করা) -->
+            <footer class="main-footer">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <div class="logo-box"><i class="fa-solid fa-mosque"></i></div>
+                        <div>
+                            <h4>মাদরাসা ম্যানেজমেন্ট সিস্টেম</h4>
+                            <p>আমাদের মাদরাসার ডিজিটাল সেবা</p>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <a href="#"><i class="fa-solid fa-table-cells-large"></i> ড্যাশবোর্ড</a>
+                        <a href="#"><i class="fa-solid fa-book-open"></i> একাডেমি সেটিংস</a>
+                        <a href="#"><i class="fa-solid fa-headset"></i> সাপোর্ট</a>
+                        <a href="#"><i class="fa-solid fa-shield-halved"></i> ট্রানজেকশন</a>
+                        <a href="#"><i class="fa-solid fa-crown"></i> প্রিমিয়াম ফিচার</a>
+                        <a href="#" style="background: rgba(255,255,255,0.3); border-radius: 50%; width: 24px; height: 24px; justify-content: center;"><i class="fa-solid fa-arrow-up"></i></a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div>© ২০২৬ সর্বস্বত্ব সংরক্ষিত • মাদরাসা ম্যানেজমেন্ট সিস্টেম</div>
+                    <div class="footer-status">
+                        <div class="status-dot"></div> সিস্টেম সক্রিয়
+                    </div>
+                    <div class="footer-dev">
+                        Developed by <span class="dev-btn"><i class="fa-solid fa-code"></i> AI Emdad IT</span>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+  <script src="/js/common.js" defer></script>
+</body>
+</html>

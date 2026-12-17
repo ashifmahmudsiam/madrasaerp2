@@ -1,0 +1,15 @@
+/* Common shared styles for MadrasaERP2 */
+:root {
+  --app-font: 'Hind Siliguri', sans-serif;
+}
+html, body { font-family: var(--app-font); }
+a { color: inherit; }
+.hidden { display: none !important; }
+
+/* simple toast */
+#app-toast {
+  position: fixed; right: 16px; bottom: 16px; z-index: 9999;
+  background: #065f46; color: #fff; padding: 10px 14px; border-radius: 8px;
+  font-size: 13px; box-shadow: 0 6px 18px rgba(0,0,0,.2); display: none;
+}
+#app-toast.show { display: block; }

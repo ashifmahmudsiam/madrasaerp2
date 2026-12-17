@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ইনভয়েস তথ্য পূরণ করুন - জামিয়াতুল মারিফ</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts for Bengali -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/common.css">
+  <link rel="stylesheet" href="/css/pages/invoice-fill.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div>
+                <h2>আবিস্কুল</h2>
+                <p>Admin Panel</p>
+            </div>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-house"></i> ড্যাশবোর্ড</div></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-user-graduate"></i> শিক্ষার্থী একাডেমি</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-chart-pie"></i> একাডেমি</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-book-open"></i> পাঠ্যক্রম</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-clipboard-list"></i> পরীক্ষা</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-calendar-check"></i> ছুটির দিন</div></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-users"></i> অভিভাবক</div></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-gear"></i> সেটিংস</div></a>
+            
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-chart-line"></i> রিপোর্ট ও এনালিটিক্স</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item active"><div class="left-part"><i class="fa-solid fa-money-bill-wave"></i> ফি ও পেমেন্ট</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <div class="nav-group">
+                <a href="#" class="nav-sub-item">ফি কালেকশন</a>
+                <a href="#" class="nav-sub-item active" style="color: #fca5a5;"><i class="fa-solid fa-file-invoice"></i> ইনভয়েস তৈরি</a>
+                <a href="#" class="nav-sub-item">ফি সেটআপ</a>
+                <a href="#" class="nav-sub-item">পেমেন্ট হিস্ট্রি</a>
+                <a href="#" class="nav-sub-item">বাকি ফি তালিকা</a>
+                <a href="#" class="nav-sub-item">ফি রিপোর্ট</a>
+                <a href="#" class="nav-sub-item">অন্যান্য পেমেন্ট</a>
+            </div>
+
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-file-invoice"></i> একাউন্টিং</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-box"></i> ইনভেন্টরি</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-chalkboard-user"></i> শিক্ষক ও স্টাফ ব্যবস্থাপনা</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-address-book"></i> যোগাযোগ ব্যবস্থাপনা</div> <i class="fa-solid fa-chevron-right"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-bullhorn"></i> নোটিশ ও ঘোষণা</div> <i class="fa-solid fa-chevron-right"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-envelope"></i> এসএমএস সার্ভিস</div> <i class="fa-solid fa-chevron-right"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-laptop"></i> ওয়েবসাইট ম্যানেজমেন্ট</div> <i class="fa-solid fa-chevron-right"></i></a>
+        </nav>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+        
+        <!-- Top Navbar -->
+        <header class="top-navbar">
+            <h1>আবিস্কুল হাজিরা ড্যাশবোর্ড</h1>
+            <div class="top-actions">
+                <button class="icon-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="icon-btn"><i class="fa-regular fa-bell"></i><span style="position: absolute; top: 0; right: 0; background: red; color: white; font-size: 9px; width: 14px; height: 14px; border-radius: 50%; display: flex; justify-content: center; align-items: center;">3</span></button>
+                <div class="profile-pill">
+                    <i class="fa-regular fa-circle-user"></i> Admin
+                </div>
+            </div>
+        </header>
+
+        <!-- Content -->
+        <div class="content-area">
+            
+            <!-- Page Header -->
+            <div class="page-header">
+                <div class="title-area">
+                    <div class="top-badges">
+                        <span class="badge-yellow"><i class="fa-solid fa-bolt"></i> ফি ব্যবস্থাপনা</span>
+                    </div>
+                    <h2><i class="fa-solid fa-file-invoice"></i> ইনভয়েস তথ্য পূরণ করুন</h2>
+                    <p>শিক্ষার্থীদের ফি বিবরণ, পরিশোধের তথ্য এবং ইনভয়েস তৈরি করুন।</p>
+                </div>
+                <div class="header-buttons">
+                    <button class="btn btn-warning"><i class="fa-solid fa-list"></i> সকল ইনভয়েস</button>
+                    <button class="btn btn-white"><i class="fa-solid fa-file-excel"></i> এক্সেল ডাউনলোড</button>
+                    <button class="btn btn-outline-white"><i class="fa-solid fa-print"></i> প্রিন্ট করুন</button>
+                </div>
+            </div>
+
+            <!-- Main Box -->
+            <div class="main-box">
+                <div class="box-header">
+                    <div><i class="fa-solid fa-file-invoice-dollar"></i> ইনভয়েস তৈরি করুন</div>
+                    <i class="fa-solid fa-ellipsis-vertical" style="cursor: pointer;"></i>
+                </div>
+                
+                <div class="box-body">
+                    
+                    <!-- Section 1: Search Student -->
+                    <div class="form-section">
+                        <div class="section-title">
+                            <span class="num">১</span> শিক্ষার্থী খুঁজুন
+                        </div>
+                        <div class="form-group">
+                            <label>শিক্ষার্থীর নাম / আইডি / মোবাইল <span>*</span></label>
+                            <div class="search-input-group">
+                                <input type="text" class="form-control" placeholder="যেমন: ২০২৬ বা 1449-৪৮ হিজরি" value="যেমন: ২০২৬ বা 1449-৪৮ হিজরি">
+                                <button class="btn-search-sm"><i class="fa-solid fa-magnifying-glass"></i></button>
+                            </div>
+                            <div class="hint-text"><i class="fa-solid fa-lightbulb"></i> শিক্ষার্থী খুঁজতে নাম, আইডি বা মোবাইল নম্বর ব্যবহার করুন।</div>
+                        </div>
+                    </div>
+
+                    <!-- Section 2: Invoice Details -->
+                    <div class="form-section">
+                        <div class="section-title">
+                            <span class="num">২</span> ইনভয়েস এর ধরন
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>ইনভয়েস এর ধরন (বাংলা) <span>*</span></label>
+                            <select class="form-control">
+                                <option>যেমন: ২০২৬ ভর্তি ফরম</option>
+                            </select>
+                            <div class="hint-text" style="color: var(--primary-green);"><i class="fa-solid fa-check-circle"></i> ১ম ও ২য় কলাম একসাথে পূরণ করতে হবে।</div>
+                        </div>
+
+                        <div class="grid-3">
+                            <div class="form-group">
+                                <label>ফি এর ধরন <span>*</span></label>
+                                <select class="form-control">
+                                    <option>-- ফি এর ধরন --</option>
+                                    <option>মাসিক বেতন</option>
+                                    <option>ভর্তি ফি</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>শ্রেণি <span>*</span></label>
+                                <select class="form-control">
+                                    <option>-- শ্রেণি --</option>
+                                    <option>প্রথম</option>
+                                    <option>দ্বিতীয়</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>ফি বিবরণ <span>*</span></label>
+                                <select class="form-control">
+                                    <option>-- ফি বিবরণ --</option>
+                                    <option>জানুয়ারি</option>
+                                    <option>ফেব্রুয়ারি</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid-2">
+                            <div class="form-group">
+                                <label>মোট টাকার পরিমাণ <span>*</span></label>
+                                <input type="text" class="form-control" value="যেমন: 1500.00">
+                                <div class="hint-text"><i class="fa-solid fa-circle-info"></i> মোট টাকার পরিমাণ <span class="math-text">1500</span> এর চেয়ে বেশি হবে না।</div>
+                            </div>
+                            <div class="form-group">
+                                <label>ইনভয়েস তারিখ <span>*</span></label>
+                                <input type="date" class="form-control" value="12-12-2026">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 3: Student Selection -->
+                    <div class="form-section">
+                        <div class="student-tools">
+                            <div class="student-tools-left">
+                                <h3><i class="fa-solid fa-users"></i> শিক্ষার্থী নির্বাচন <span style="font-size: 11px; font-weight: normal; color: var(--text-gray);">(আবশ্যক)</span></h3>
+                            </div>
+                            <div class="student-tools-right">
+                                <button class="btn-sm"><i class="fa-solid fa-list"></i> সব দেখান</button>
+                                <select class="form-control" style="width: auto; padding: 4px 10px;">
+                                    <option>1449</option>
+                                    <option>1448</option>
+                                </select>
+                                <button class="btn-sm active"><i class="fa-solid fa-check-square"></i> সব নির্বাচন করুন</button>
+                                <button class="btn-sm"><i class="fa-solid fa-square"></i> সব আনসিলেক্ট করুন</button>
+                                <button class="btn-sm"><i class="fa-solid fa-xmark"></i> বাদ দিন</button>
+                            </div>
+                        </div>
+
+                        <!-- Student Grid -->
+                        <div class="student-grid">
+                            <!-- Student 1 -->
+                            <div class="student-card">
+                                <div class="custom-checkbox"><i class="fa-solid fa-check"></i></div>
+                                <div class="student-info">
+                                    <span class="student-name">শাহাদাৎ</span>
+                                    <span class="student-id">SHAHADAT</span>
+                                </div>
+                            </div>
+                            <!-- Student 2 -->
+                            <div class="student-card">
+                                <div class="custom-checkbox"><i class="fa-solid fa-check"></i></div>
+                                <div class="student-info">
+                                    <span class="student-name">মিযানুর</span>
+                                    <span class="student-id">MIZANUR</span>
+                                </div>
+                            </div>
+                            <!-- Student 3 -->
+                            <div class="student-card">
+                                <div class="custom-checkbox"><i class="fa-solid fa-check"></i></div>
+                                <div class="student-info">
+                                    <span class="student-name">মুশফিকুর</span>
+                                    <span class="student-id">MUSHFIQUR</span>
+                                </div>
+                            </div>
+                            <!-- Student 4 -->
+                            <div class="student-card">
+                                <div class="custom-checkbox"><i class="fa-solid fa-check"></i></div>
+                                <div class="student-info">
+                                    <span class="student-name">তাকবির</span>
+                                    <span class="student-id">TAKBIR</span>
+                                </div>
+                            </div>
+                            <!-- Student 5 -->
+                            <div class="student-card">
+                                <div class="custom-checkbox"><i class="fa-solid fa-check"></i></div>
+                                <div class="student-info">
+                                    <span class="student-name">আরিফ</span>
+                                    <span class="student-id">ARIF</span>
+                                </div>
+                            </div>
+                            <!-- Student 6 -->
+                            <div class="student-card active">
+                                <div class="custom-checkbox"><i class="fa-solid fa-check"></i></div>
+                                <div class="student-info">
+                                    <span class="student-name">রাকিব</span>
+                                    <span class="student-id">RAKIB</span>
+                                </div>
+                            </div>
+                            <!-- Student 7 -->
+                            <div class="student-card">
+                                <div class="custom-checkbox"><i class="fa-solid fa-check"></i></div>
+                                <div class="student-info">
+                                    <span class="student-name">সাদিক</span>
+                                    <span class="student-id">SADIQ</span>
+                                </div>
+                            </div>
+                            <!-- Student 8 -->
+                            <div class="student-card">
+                                <div class="custom-checkbox"><i class="fa-solid fa-check"></i></div>
+                                <div class="student-info">
+                                    <span class="student-name">রায়হান</span>
+                                    <span class="student-id">RAYHAN</span>
+                                </div>
+                            </div>
+                            <!-- Student 9 -->
+                            <div class="student-card">
+                                <div class="custom-checkbox"><i class="fa-solid fa-check"></i></div>
+                                <div class="student-info">
+                                    <span class="student-name">সাব্বির</span>
+                                    <span class="student-id">SABBIR</span>
+                                </div>
+                            </div>
+                            <!-- Student 10 -->
+                            <div class="student-card">
+                                <div class="custom-checkbox"><i class="fa-solid fa-check"></i></div>
+                                <div class="student-info">
+                                    <span class="student-name">সাইফুল</span>
+                                    <span class="student-id">SAIFUL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Submit Area -->
+                    <div class="submit-area">
+                        <button class="btn-cancel">বাতিল করুন</button>
+                        <button class="btn-submit-green"><i class="fa-solid fa-file-invoice"></i> ইনভয়েস তৈরি করুন</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Blank Space to push footer down -->
+            <div class="blank-space"></div>
+
+            <!-- Footer -->
+            <footer class="main-footer">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <div class="logo-box"><i class="fa-solid fa-mosque"></i></div>
+                        <div>
+                            <h4>মাদরাসা ম্যানেজমেন্ট সিস্টেম</h4>
+                            <p>জামিয়াতুল মারিফ আল-ইসলামিয়া</p>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <a href="#"><i class="fa-solid fa-table-cells-large"></i> ড্যাশবোর্ড</a>
+                        <a href="#"><i class="fa-solid fa-book-open"></i> একাডেমি সেটিংস</a>
+                        <a href="#"><i class="fa-solid fa-headset"></i> সাপোর্ট</a>
+                        <a href="#"><i class="fa-solid fa-shield-halved"></i> ট্রানজেকশন</a>
+                        <a href="#"><i class="fa-solid fa-crown"></i> প্রিমিয়াম ফিচার</a>
+                        <a href="#" style="background: rgba(255,255,255,0.3); border-radius: 50%; width: 24px; height: 24px; justify-content: center;"><i class="fa-solid fa-arrow-up"></i></a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div>© ২০২৬ সর্বস্বত্ব সংরক্ষিত • মাদরাসা ম্যানেজমেন্ট সিস্টেম</div>
+                    <div class="footer-status">
+                        <div class="status-dot"></div> সিস্টেম সক্রিয়
+                    </div>
+                    <div class="footer-dev">
+                        Developed by <span class="dev-btn"><i class="fa-solid fa-code"></i> AI Emdad IT</span>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+  <script src="/js/common.js" defer></script>
+</body>
+</html>

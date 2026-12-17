@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>নতুন শিক্ষার্থী ভর্তি ফরম - আবিস্কুল</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts for Bengali -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/common.css">
+  <link rel="stylesheet" href="/css/pages/student-admission-fill.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div>
+                <h2>আবিস্কুল</h2>
+                <p>Admin Panel</p>
+            </div>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-house"></i> ড্যাশবোর্ড</div></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-user-graduate"></i> শিক্ষার্থী একাডেমি</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <div class="nav-group">
+                <a href="#" class="nav-sub-item active" style="color: #fca5a5;"><i class="fa-solid fa-plus"></i> নতুন শিক্ষার্থী ভর্তি</a>
+                <a href="#" class="nav-sub-item">শিক্ষার্থী তালিকা</a>
+                <a href="#" class="nav-sub-item">শিক্ষার্থী প্রোফাইল</a>
+                <a href="#" class="nav-sub-item">অভিভাবক তথ্য</a>
+            </div>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-chart-pie"></i> একাডেমি</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-book-open"></i> পাঠ্যক্রম</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-clipboard-list"></i> পরীক্ষা</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-calendar-check"></i> ছুটির দিন</div></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-users"></i> অভিভাবক</div></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-gear"></i> সেটিংস</div></a>
+            
+            <a href="#" class="nav-item" style="margin-top: 10px;"><div class="left-part"><i class="fa-solid fa-chart-line"></i> রিপোর্ট ও এনালিটিক্স</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-money-bill-wave"></i> ফি ও পেমেন্ট</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-file-invoice"></i> একাউন্টিং</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-box"></i> ইনভেন্টরি</div> <i class="fa-solid fa-chevron-down"></i></a>
+
+            <div style="margin-top: 15px;">
+                <a href="#" class="btn-sidebar-action btn-yellow"><i class="fa-solid fa-bolt"></i> নতুন ফি</a>
+                <a href="#" class="btn-sidebar-action btn-red"><i class="fa-solid fa-power-off"></i> লগআউট</a>
+            </div>
+        </nav>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+        
+        <!-- Top Navbar -->
+        <header class="top-navbar">
+            <h1>আবিস্কুল হাজিরা ড্যাশবোর্ড</h1>
+            <div class="top-actions">
+                <button class="icon-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="icon-btn"><i class="fa-regular fa-bell"></i></button>
+                <div class="profile-pill">
+                    <i class="fa-regular fa-circle-user"></i> বাবুল হোসেন
+                </div>
+            </div>
+        </header>
+
+        <!-- Content -->
+        <div class="content-area">
+            
+            <!-- Page Header -->
+            <div class="page-header">
+                <div>
+                    <div class="header-badges">
+                        <span class="badge-light"><i class="fa-solid fa-user-plus"></i> নতুন শিক্ষার্থী</span>
+                        <span class="badge-yellow">Beta 1.0</span>
+                    </div>
+                    <h2><i class="fa-solid fa-id-card"></i> নতুন শিক্ষার্থী ভর্তি ফরম</h2>
+                    <p>শিক্ষার্থীর ব্যক্তিগত, পারিবারিক, ঠিকানা ও একাডেমিক তথ্য সঠিকভাবে পূরণ করুন।</p>
+                </div>
+                <div class="header-buttons">
+                    <button class="btn btn-outline-white"><i class="fa-solid fa-print"></i> প্রিন্ট ফরম</button>
+                    <button class="btn btn-white"><i class="fa-solid fa-backward"></i> ফিরে যান</button>
+                </div>
+            </div>
+
+            <!-- Info Alert -->
+            <div class="info-alert">
+                <div>
+                    <div class="left">
+                        <div class="icon"><i class="fa-solid fa-info"></i></div>
+                        <h4>স্বাগতম!</h4>
+                    </div>
+                    <p>নিচের ফরমটি সঠিকভাবে পূরণ করুন। আপনার দেওয়া তথ্য সুরক্ষিত থাকবে।</p>
+                    <div class="action-btns-alert">
+                        <a href="#" class="btn-green-solid"><i class="fa-solid fa-file-excel"></i> এক্সেল ডাউনলোড</a>
+                        <a href="#" class="btn-white-outline"><i class="fa-solid fa-file-csv"></i> ডাটা আপলোড</a>
+                    </div>
+                </div>
+                <div>
+                    <a href="#" class="btn-white-outline" style="font-size: 10px;"><i class="fa-solid fa-list"></i> ভর্তি নির্দেশিকা</a>
+                </div>
+            </div>
+
+            <!-- Basic Info Section -->
+            <div class="form-section">
+                <div class="section-header">
+                    <h3><i class="fa-solid fa-user-graduate"></i> শিক্ষার্থীর মৌলিক তথ্য</h3>
+                    <span class="badge-light" style="background: #e5e7eb; color: var(--text-dark);">ধাপ ১/৪</span>
+                </div>
+                <div class="section-body">
+                    <div class="grid-3">
+                        <div class="form-group">
+                            <label>নাম (বাংলায়) <span>*</span></label>
+                            <input type="text" class="form-control" placeholder="শিক্ষার্থীর নাম বাংলায়">
+                        </div>
+                        <div class="form-group">
+                            <label>নাম (ইংরেজি)</label>
+                            <input type="text" class="form-control" placeholder="Student Name in English">
+                        </div>
+                        <div class="form-group">
+                            <label>নাম (আরবি)</label>
+                            <input type="text" class="form-control" placeholder="الاسم بالعربية">
+                        </div>
+                    </div>
+                    
+                    <div class="grid-4">
+                        <div class="form-group">
+                            <label>শ্রেণি <span>*</span></label>
+                            <select class="form-control">
+                                <option>শ্রেণি নির্বাচন করুন</option>
+                                <option>প্রথম</option>
+                                <option>দ্বিতীয়</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>মাসিক ফি</label>
+                            <input type="text" class="form-control" placeholder="মাসিক ফি">
+                        </div>
+                        <div class="form-group">
+                            <label>ভর্তি ফি</label>
+                            <input type="text" class="form-control" placeholder="ভর্তি ফি">
+                        </div>
+                        <div class="form-group">
+                            <label>শিক্ষার্থীর ধরন</label>
+                            <select class="form-control">
+                                <option>নির্বাচন করুন</option>
+                                <option>নতুন</option>
+                                <option>পুরাতন</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Parents Info Section -->
+            <div class="form-section">
+                <div class="section-header">
+                    <h3><i class="fa-solid fa-users"></i> পিতা ও মাতার তথ্য</h3>
+                </div>
+                <div class="section-body">
+                    <div class="grid-2" style="gap: 20px;">
+                        <!-- Father Info -->
+                        <div>
+                            <h4 style="font-size: 12px; margin-bottom: 10px; color: var(--primary-green);"><i class="fa-solid fa-male"></i> পিতার তথ্য</h4>
+                            <div class="form-group">
+                                <label>পিতার নাম (বাংলায়) <span>*</span></label>
+                                <input type="text" class="form-control" placeholder="পিতার নাম বাংলায়">
+                            </div>
+                            <div class="form-group">
+                                <label>পিতার নাম (ইংরেজি)</label>
+                                <input type="text" class="form-control" placeholder="Father's Name in English">
+                            </div>
+                            <div class="grid-2">
+                                <div class="form-group">
+                                    <label>পেশা</label>
+                                    <input type="text" class="form-control" placeholder="পেশা">
+                                </div>
+                                <div class="form-group">
+                                    <label>মোবাইল নাম্বার</label>
+                                    <input type="text" class="form-control" placeholder="01XXXXXXXXX">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Mother Info -->
+                        <div>
+                            <h4 style="font-size: 12px; margin-bottom: 10px; color: var(--primary-green);"><i class="fa-solid fa-female"></i> মাতার তথ্য</h4>
+                            <div class="form-group">
+                                <label>মাতার নাম (বাংলায়) <span>*</span></label>
+                                <input type="text" class="form-control" placeholder="মাতার নাম বাংলায়">
+                            </div>
+                            <div class="form-group">
+                                <label>মাতার নাম (ইংরেজি)</label>
+                                <input type="text" class="form-control" placeholder="Mother's Name in English">
+                            </div>
+                            <div class="grid-2">
+                                <div class="form-group">
+                                    <label>পেশা</label>
+                                    <input type="text" class="form-control" placeholder="পেশা">
+                                </div>
+                                <div class="form-group">
+                                    <label>মোবাইল নাম্বার</label>
+                                    <input type="text" class="form-control" placeholder="01XXXXXXXXX">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Address Info Section -->
+            <div class="form-section">
+                <div class="section-header">
+                    <h3><i class="fa-solid fa-location-dot"></i> ঠিকানা তথ্য</h3>
+                </div>
+                <div class="section-body">
+                    <div class="grid-2" style="gap: 20px;">
+                        <!-- Present Address -->
+                        <div>
+                            <h4 style="font-size: 12px; margin-bottom: 10px; color: var(--primary-green);"><i class="fa-solid fa-map-location-dot"></i> বর্তমান ঠিকানা</h4>
+                            <div class="form-group">
+                                <label>গ্রাম/বাজার/এলাকা <span>*</span></label>
+                                <input type="text" class="form-control" placeholder="গ্রাম/বাজার/এলাকা">
+                            </div>
+                            <div class="grid-2">
+                                <div class="form-group">
+                                    <label>উপজেলা</label>
+                                    <input type="text" class="form-control" placeholder="উপজেলা">
+                                </div>
+                                <div class="form-group">
+                                    <label>জেলা</label>
+                                    <input type="text" class="form-control" placeholder="জেলা">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Permanent Address -->
+                        <div>
+                            <h4 style="font-size: 12px; margin-bottom: 10px; color: var(--primary-green);"><i class="fa-solid fa-house"></i> স্থায়ী ঠিকানা <span style="font-size: 10px; font-weight: normal; color: var(--text-gray);">(বর্তমান ঠিকানা একই হলে চেক করুন)</span></h4>
+                            <div class="form-group">
+                                <label>গ্রাম/বাজার/এলাকা <span>*</span></label>
+                                <input type="text" class="form-control" placeholder="গ্রাম/বাজার/এলাকা">
+                            </div>
+                            <div class="grid-2">
+                                <div class="form-group">
+                                    <label>উপজেলা</label>
+                                    <input type="text" class="form-control" placeholder="উপজেলা">
+                                </div>
+                                <div class="form-group">
+                                    <label>জেলা</label>
+                                    <input type="text" class="form-control" placeholder="জেলা">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Guardian Info Section -->
+            <div class="form-section">
+                <div class="section-header">
+                    <h3><i class="fa-solid fa-user-shield"></i> অভিভাবক ও একাডেমিক তথ্য</h3>
+                </div>
+                <div class="section-body">
+                    <div class="grid-3">
+                        <div class="form-group">
+                            <label>অভিভাবকের নাম <span>*</span></label>
+                            <input type="text" class="form-control" placeholder="অভিভাবকের নাম">
+                        </div>
+                        <div class="form-group">
+                            <label>সম্পর্ক</label>
+                            <input type="text" class="form-control" placeholder="পিতা/মাতা/ভাই/অন্যান্য">
+                        </div>
+                        <div class="form-group">
+                            <label>অভিভাবকের মোবাইল <span>*</span></label>
+                            <input type="text" class="form-control" placeholder="01XXXXXXXXX">
+                        </div>
+                    </div>
+                    <div class="grid-2" style="margin-top: 10px;">
+                         <div class="form-group">
+                            <label>বিষয়/শাখা</label>
+                            <select class="form-control">
+                                <option>বিষয় নির্বাচন করুন</option>
+                                <option>সাধারণ</option>
+                                <option>বিজ্ঞান</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>আগের প্রতিষ্ঠানের নাম</label>
+                            <input type="text" class="form-control" placeholder="আগের প্রতিষ্ঠানের নাম">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Payment Details Section -->
+            <div class="form-section">
+                <div class="section-header">
+                    <h3><i class="fa-solid fa-money-check-dollar"></i> পেমেন্ট তথ্য</h3>
+                </div>
+                <div class="section-body">
+                    <div class="grid-4">
+                        <div class="form-group">
+                            <label>ভর্তি ফি</label>
+                            <select class="form-control">
+                                <option>ভর্তি ফি</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>মোট ফি</label>
+                            <select class="form-control">
+                                <option>মোট ফি</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>পেমেন্ট এর ধরন</label>
+                            <select class="form-control">
+                                <option>পেমেন্ট এর ধরন</option>
+                                <option>নগদ</option>
+                                <option>বিকাশ</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>পেমেন্ট তারিখ</label>
+                            <input type="date" class="form-control" value="2026-12-12">
+                        </div>
+                    </div>
+                    
+                    <div class="grid-2" style="margin-top: 10px;">
+                        <div class="form-group">
+                            <label>ট্রানজেকশন আইডি / রেফারেন্স</label>
+                            <input type="text" class="form-control" placeholder="ZKTeco / Biometric ID">
+                        </div>
+                        <div class="form-group">
+                            <label>রেফারেন্স নোট</label>
+                            <input type="text" class="form-control" placeholder="রেফারেন্স নোট">
+                        </div>
+                    </div>
+
+                    <div class="grid-4" style="margin-top: 15px;">
+                        <!-- File Upload -->
+                        <div class="form-group">
+                            <label>ছবি আপলোড</label>
+                            <div class="upload-box">
+                                <i class="fa-solid fa-cloud-arrow-up"></i>
+                                <div>
+                                    <p>Choose File</p>
+                                    <p style="font-size: 9px;">সর্বোচ্চ ফাইল সাইজ ২MB</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Payment Summary -->
+                        <div class="form-group">
+                            <label>পেমেন্ট সামারি</label>
+                            <div class="payment-method active" style="justify-content: space-between;">
+                                <span style="font-size: 11px; color: var(--primary-green);"><i class="fa-solid fa-check-circle"></i> নগদ</span>
+                                <span style="font-size: 11px; font-weight: 600;">৳ 5,000</span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>বাকি তথ্য</label>
+                            <div class="payment-method" style="background: #f9fafb; justify-content: space-between;">
+                                <span style="font-size: 11px; color: var(--text-gray);">৳ 0.00</span>
+                                <span style="font-size: 11px; color: var(--text-gray);">মোট বাকি</span>
+                            </div>
+                        </div>
+                         <div class="form-group">
+                            <label>ফি সংক্রান্ত নোটিশ</label>
+                            <div class="payment-method" style="background: #fef2f2; border-color: #fecaca; display: flex; gap: 10px;">
+                                <i class="fa-solid fa-circle-exclamation" style="color: var(--red);"></i>
+                                <div>
+                                    <span style="font-size: 11px; color: var(--red); display: block;">ফি সংক্রান্ত নোটিশ</span>
+                                    <span style="font-size: 9px; color: var(--text-gray);">ভর্তির সময় অফিস চলাকালীন ফি পরিশোধ করতে হবে।</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Form Actions -->
+            <div class="action-buttons">
+                <button class="btn-white-outline"><i class="fa-solid fa-times"></i> বাতিল করুন</button>
+                <button class="btn-green-solid" style="padding: 8px 20px; font-size: 12px;"><i class="fa-solid fa-save"></i> সেভ করুন</button>
+            </div>
+
+            <!-- Footer -->
+            <footer class="main-footer">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <div class="logo-box"><i class="fa-solid fa-mosque"></i></div>
+                        <div>
+                            <h4>মাদরাসা ম্যানেজমেন্ট সিস্টেম</h4>
+                            <p>আমাদের মাদরাসার ডিজিটাল সেবা</p>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <a href="#"><i class="fa-solid fa-table-cells-large"></i> ড্যাশবোর্ড</a>
+                        <a href="#"><i class="fa-solid fa-book-open"></i> একাডেমি সেটিংস</a>
+                        <a href="#"><i class="fa-solid fa-headset"></i> সাপোর্ট</a>
+                        <a href="#"><i class="fa-solid fa-shield-halved"></i> ট্রানজেকশন</a>
+                        <a href="#"><i class="fa-solid fa-crown"></i> প্রিমিয়াম ফিচার</a>
+                        <a href="#" style="background: rgba(255,255,255,0.3); border-radius: 50%; width: 24px; height: 24px; justify-content: center;"><i class="fa-solid fa-arrow-up"></i></a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div>© ২০২৬ সর্বস্বত্ব সংরক্ষিত • মাদরাসা ম্যানেজমেন্ট সিস্টেম</div>
+                    <div class="footer-status">
+                        <div class="status-dot"></div> সিস্টেম সক্রিয়
+                    </div>
+                    <div class="footer-dev">
+                        Developed by <span class="dev-btn"><i class="fa-solid fa-code"></i> AI Emdad IT</span>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+  <script src="/js/common.js" defer></script>
+</body>
+</html>

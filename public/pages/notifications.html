@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>নোটিফিকেশন ও অ্যালার্ট ব্যবস্থাপনা - জামিয়াতুল মারিফ</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts for Bengali -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/common.css">
+  <link rel="stylesheet" href="/css/pages/notifications.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-icon"><i class="fa-solid fa-mosque"></i></div>
+            <div>
+                <h2>ফেনী পাইলট</h2>
+                <p>Admin Panel</p>
+            </div>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-calendar-days"></i> জবাবদিহিতা</div> <i class="fa-solid fa-chevron-right"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-graduation-cap"></i> একাডেমিক</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item active" style="background: rgba(255,255,255,0.05); border-left-color: transparent;"><div class="left-part"><i class="fa-solid fa-clipboard-list"></i> পরীক্ষা ও জবাবদিহিতা</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item active"><div class="left-part"><i class="fa-solid fa-file-lines"></i> বোর্ড পরীক্ষা</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item active"><div class="left-part"><i class="fa-solid fa-user-tie"></i> অনলাইন ভর্তি</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item active"><div class="left-part"><i class="fa-solid fa-book"></i> লাইব্রেরি</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item active" style="margin-top: 10px;"><div class="left-part"><i class="fa-solid fa-chalkboard-user"></i> শিক্ষক ও স্টাফ ব্যবস্থাপনা</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item active"><div class="left-part"><i class="fa-solid fa-wallet"></i> আয়-ব্যয় হিসাব</div> <i class="fa-solid fa-chevron-down"></i></a>
+            
+            <a href="#" class="nav-item active" style="margin-top: 10px;"><div class="left-part"><i class="fa-solid fa-envelope"></i> ইমেইল ও এসএমএস</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <div class="nav-group">
+                <a href="#" class="nav-sub-item">ইমেইল ড্যাশবোর্ড</a>
+                <a href="#" class="nav-sub-item active" style="color: #fca5a5;"><i class="fa-solid fa-bell"></i> নোটিফিকেশন</a>
+                <a href="#" class="nav-sub-item">নোটিফিকেশন হিস্ট্রি</a>
+                <a href="#" class="nav-sub-item">সেটিংস</a>
+            </div>
+
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-gear"></i> সেটিংস</div> <i class="fa-solid fa-chevron-right"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-circle-question"></i> হেল্পলাইন ও সাপোর্ট</div> <i class="fa-solid fa-chevron-right"></i></a>
+        </nav>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+        
+        <!-- Top Navbar -->
+        <header class="top-navbar">
+            <h1>জামিয়াতুল মারিফ আল-ইসলামিয়া</h1>
+            <div class="top-actions">
+                <button class="icon-btn"><i class="fa-solid fa-expand"></i></button>
+                <button class="icon-btn" style="position: relative;">
+                    <i class="fa-regular fa-bell"></i>
+                    <span style="position: absolute; top: 0; right: 0; background: red; color: white; font-size: 9px; width: 14px; height: 14px; border-radius: 50%; display: flex; justify-content: center; align-items: center;">4</span>
+                </button>
+                <div class="profile-pill">
+                    <i class="fa-regular fa-circle-user"></i> মোঃ বাবুল
+                </div>
+            </div>
+        </header>
+
+        <!-- Content -->
+        <div class="content-area">
+            
+            <!-- Page Header -->
+            <div class="page-header">
+                <div class="title-area">
+                    <h2><i class="fa-solid fa-bell"></i> নোটিফিকেশন ও অ্যালার্ট ব্যবস্থাপনা</h2>
+                    <p>শিক্ষার্থী, অভিভাবক এবং স্টাফদের জন্য নোটিফিকেশন তৈরি এবং পরিচালনা করুন।</p>
+                </div>
+                <div class="header-buttons">
+                    <button class="btn btn-outline-white"><i class="fa-solid fa-history"></i> লগ দেখুন</button>
+                    <button class="btn btn-white"><i class="fa-solid fa-cog"></i> সেটিংস</button>
+                </div>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p>মোট পাঠানো নোটিফিকেশন</p>
+                        <h3>0</h3>
+                    </div>
+                    <div class="stat-icon green"><i class="fa-solid fa-paper-plane"></i></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p>সফল ডেলিভারি</p>
+                        <h3>0</h3>
+                    </div>
+                    <div class="stat-icon blue"><i class="fa-solid fa-check-circle"></i></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p>ব্যর্থ ডেলিভারি</p>
+                        <h3>0</h3>
+                    </div>
+                    <div class="stat-icon yellow"><i class="fa-solid fa-times-circle"></i></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p>অপেক্ষমাণ নোটিফিকেশন</p>
+                        <h3>0</h3>
+                    </div>
+                    <div class="stat-icon green"><i class="fa-solid fa-clock"></i></div>
+                </div>
+            </div>
+
+            <!-- Main Grid -->
+            <div class="main-grid">
+                
+                <!-- Left Panel: Form -->
+                <div class="panel">
+                    <div class="panel-header">
+                        <h3><i class="fa-solid fa-plus-circle"></i> নতুন নোটিফিকেশন তৈরি করুন</h3>
+                    </div>
+                    <div class="panel-body">
+                        <form>
+                            <div class="form-group">
+                                <label>শিরোনাম <span>*</span></label>
+                                <input type="text" class="form-control" placeholder="নোটিফিকেশনের শিরোনাম লিখুন">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>বার্তা <span>*</span></label>
+                                <textarea class="form-control" placeholder="নোটিফিকেশনের মূল বার্তা এখানে লিখুন..."></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label>প্রাপক নির্বাচন করুন</label>
+                                <select class="form-control">
+                                    <option>সবাই</option>
+                                    <option>শিক্ষার্থী</option>
+                                    <option>অভিভাবক</option>
+                                    <option>শিক্ষক</option>
+                                </select>
+                            </div>
+
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="push">
+                                <label for="push">পুশ নোটিফিকেশন পাঠান</label>
+                            </div>
+
+                            <div class="file-upload">
+                                <i class="fa-solid fa-cloud-arrow-up" style="font-size: 20px; margin-bottom: 5px;"></i>
+                                <p>ছবি বা ফাইল আপলোড করুন (ঐচ্ছিক)</p>
+                            </div>
+
+                            <button type="button" class="btn-submit-green"><i class="fa-solid fa-paper-plane"></i> নোটিফিকেশন পাঠান</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Right Panel: List -->
+                <div class="panel">
+                    <div class="panel-header" style="background: #0f172a; color: white; border-bottom: none;">
+                        <h3 style="color: white;"><i class="fa-solid fa-list" style="color: white;"></i> পাঠানো নোটিফিকেশনের তালিকা</h3>
+                        <span class="badge badge-blue">সর্বমোট</span>
+                    </div>
+                    
+                    <div class="log-tools">
+                        <div class="search-input">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" placeholder="খুঁজুন...">
+                        </div>
+                    </div>
+
+                    <div class="panel-body" style="padding: 0;">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>শিরোনাম</th>
+                                    <th>প্রাপক</th>
+                                    <th>স্ট্যাটাস</th>
+                                    <th style="text-align: right;">একশন</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Row 1 -->
+                                <tr>
+                                    <td>
+                                        <span class="log-title">আজকের নোটিফিকেশন</span>
+                                        <span class="log-date"><i class="fa-regular fa-calendar"></i> 12/12/2026</span>
+                                    </td>
+                                    <td>সবাই</td>
+                                    <td><span class="badge badge-blue">পাঠানো হয়েছে</span></td>
+                                    <td>
+                                        <div class="action-btns">
+                                            <button class="btn-icon blue"><i class="fa-solid fa-eye"></i></button>
+                                            <button class="btn-icon red"><i class="fa-solid fa-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <!-- Row 2 -->
+                                <tr>
+                                    <td>
+                                        <span class="log-title">পরীক্ষার রুটিন</span>
+                                        <span class="log-date"><i class="fa-regular fa-calendar"></i> 12/12/2026</span>
+                                    </td>
+                                    <td>শিক্ষার্থী</td>
+                                    <td><span class="badge badge-blue">পাঠানো হয়েছে</span></td>
+                                    <td>
+                                        <div class="action-btns">
+                                            <button class="btn-icon blue"><i class="fa-solid fa-eye"></i></button>
+                                            <button class="btn-icon red"><i class="fa-solid fa-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <!-- Row 3 -->
+                                <tr>
+                                    <td>
+                                        <span class="log-title">ফি রিমাইন্ডার</span>
+                                        <span class="log-date"><i class="fa-regular fa-calendar"></i> 12/12/2026</span>
+                                    </td>
+                                    <td>অভিভাবক</td>
+                                    <td><span class="badge badge-blue">পাঠানো হয়েছে</span></td>
+                                    <td>
+                                        <div class="action-btns">
+                                            <button class="btn-icon blue"><i class="fa-solid fa-eye"></i></button>
+                                            <button class="btn-icon red"><i class="fa-solid fa-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <!-- Row 4 -->
+                                <tr>
+                                    <td>
+                                        <span class="log-title">অনুপস্থিতি নোটিফিকেশন</span>
+                                        <span class="log-date"><i class="fa-regular fa-calendar"></i> 12/12/2026</span>
+                                    </td>
+                                    <td>অভিভাবক</td>
+                                    <td><span class="badge badge-blue">পাঠানো হয়েছে</span></td>
+                                    <td>
+                                        <div class="action-btns">
+                                            <button class="btn-icon blue"><i class="fa-solid fa-eye"></i></button>
+                                            <button class="btn-icon red"><i class="fa-solid fa-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <!-- Row 5 -->
+                                <tr>
+                                    <td>
+                                        <span class="log-title">আজকের নোটিফিকেশন</span>
+                                        <span class="log-date"><i class="fa-regular fa-calendar"></i> 12/12/2026</span>
+                                    </td>
+                                    <td>সবাই</td>
+                                    <td><span class="badge badge-blue">পাঠানো হয়েছে</span></td>
+                                    <td>
+                                        <div class="action-btns">
+                                            <button class="btn-icon blue"><i class="fa-solid fa-eye"></i></button>
+                                            <button class="btn-icon red"><i class="fa-solid fa-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                 <!-- Row 6 -->
+                                 <tr>
+                                    <td>
+                                        <span class="log-title">পরীক্ষার রুটিন</span>
+                                        <span class="log-date"><i class="fa-regular fa-calendar"></i> 12/12/2026</span>
+                                    </td>
+                                    <td>শিক্ষার্থী</td>
+                                    <td><span class="badge badge-blue">পাঠানো হয়েছে</span></td>
+                                    <td>
+                                        <div class="action-btns">
+                                            <button class="btn-icon blue"><i class="fa-solid fa-eye"></i></button>
+                                            <button class="btn-icon red"><i class="fa-solid fa-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                 <!-- Row 7 -->
+                                 <tr>
+                                    <td>
+                                        <span class="log-title">ফি রিমাইন্ডার</span>
+                                        <span class="log-date"><i class="fa-regular fa-calendar"></i> 12/12/2026</span>
+                                    </td>
+                                    <td>অভিভাবক</td>
+                                    <td><span class="badge badge-blue">পাঠানো হয়েছে</span></td>
+                                    <td>
+                                        <div class="action-btns">
+                                            <button class="btn-icon blue"><i class="fa-solid fa-eye"></i></button>
+                                            <button class="btn-icon red"><i class="fa-solid fa-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                 <!-- Row 8 -->
+                                 <tr>
+                                    <td>
+                                        <span class="log-title">অনুপস্থিতি নোটিফিকেশন</span>
+                                        <span class="log-date"><i class="fa-regular fa-calendar"></i> 12/12/2026</span>
+                                    </td>
+                                    <td>অভিভাবক</td>
+                                    <td><span class="badge badge-blue">পাঠানো হয়েছে</span></td>
+                                    <td>
+                                        <div class="action-btns">
+                                            <button class="btn-icon blue"><i class="fa-solid fa-eye"></i></button>
+                                            <button class="btn-icon red"><i class="fa-solid fa-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                 <!-- Row 9 -->
+                                 <tr>
+                                    <td>
+                                        <span class="log-title">আজকের নোটিফিকেশন</span>
+                                        <span class="log-date"><i class="fa-regular fa-calendar"></i> 12/12/2026</span>
+                                    </td>
+                                    <td>সবাই</td>
+                                    <td><span class="badge badge-blue">পাঠানো হয়েছে</span></td>
+                                    <td>
+                                        <div class="action-btns">
+                                            <button class="btn-icon blue"><i class="fa-solid fa-eye"></i></button>
+                                            <button class="btn-icon red"><i class="fa-solid fa-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer -->
+            <footer class="main-footer">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <div class="logo-box"><i class="fa-solid fa-mosque"></i></div>
+                        <div>
+                            <h4>মাদরাসা ম্যানেজমেন্ট সিস্টেম</h4>
+                            <p>জামিয়াতুল মারিফ আল-ইসলামিয়া</p>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <a href="#"><i class="fa-solid fa-table-cells-large"></i> ড্যাশবোর্ড</a>
+                        <a href="#"><i class="fa-solid fa-book-open"></i> একাডেমি সেটিংস</a>
+                        <a href="#"><i class="fa-solid fa-headset"></i> সাপোর্ট</a>
+                        <a href="#"><i class="fa-solid fa-shield-halved"></i> ট্রানজেকশন</a>
+                        <a href="#"><i class="fa-solid fa-crown"></i> প্রিমিয়াম ফিচার</a>
+                        <a href="#" style="background: rgba(255,255,255,0.3); border-radius: 50%; width: 24px; height: 24px; justify-content: center;"><i class="fa-solid fa-arrow-up"></i></a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div>© ২০২৬ সর্বস্বত্ব সংরক্ষিত • মাদরাসা ম্যানেজমেন্ট সিস্টেম</div>
+                    <div class="footer-status">
+                        <div class="status-dot"></div> সিস্টেম সক্রিয়
+                    </div>
+                    <div class="footer-dev">
+                        Developed by <span class="dev-btn"><i class="fa-solid fa-code"></i> AI Emdad IT</span>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+  <script src="/js/common.js" defer></script>
+</body>
+</html>

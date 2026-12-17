@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বইয়ের ক্যাটাগরি ব্যবস্থাপনা</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/css/common.css">
+  <link rel="stylesheet" href="/css/pages/library-categories.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-logo"><i class="fa-solid fa-book-quran"></i></div>
+            <div>
+                <h2>শেখ শাহেদ</h2>
+                <p>Admin (শিক্ষক)</p>
+            </div>
+        </div>
+
+        <ul class="sidebar-menu">
+            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-house"></i> ড্যাশবোর্ড</span></a></li>
+            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-chalkboard-user"></i> শিক্ষার্থী ব্যবস্থাপনা</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-clipboard-list"></i> চাইবোর্ড</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-book"></i> একাডেমিক</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-pen-to-square"></i> পরীক্ষা ও রেজাল্ট</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-file-invoice"></i> রিপোর্ট</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-users"></i> জবাবদিহি ট্র্যাকিং</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-coins"></i> বেতন</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-chart-line"></i> ফি ও বেতন ব্যবস্থাপনা</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="#"><span class="left-icon"><i class="fa-regular fa-calendar-check"></i> ছাড়-বাড় হিসাব</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-graduation-cap"></i> এসএসসি পরীক্ষার্থী</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-robot"></i> অ্যাপ্লিকেশন সেটিংস</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-gear"></i> সেটিংস</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-share-nodes"></i> রেফারেল ও অ্যাফিলিয়েট</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-server"></i> সাইটের সেটিংস</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-headset"></i> সাপোর্ট সেন্টার</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+            
+            <!-- Active Menu Item -->
+            <li>
+                <a href="#" class="active" style="background-color: rgba(255,255,255,0.05);">
+                    <span class="left-icon"><i class="fa-solid fa-book-open"></i> লাইব্রেরি</span> 
+                    <i class="fa-solid fa-chevron-down"></i>
+                </a>
+                <ul class="submenu">
+                    <li><a href="#">বই ও কিতাব ব্যবস্থাপনা</a></li>
+                    <li><a href="#" class="active-sub">বইয়ের ক্যাটাগরি</a></li>
+                    <li><a href="#">বই ইস্যু করুন</a></li>
+                    <li><a href="#">ইস্যুকৃত বইসমূহ</a></li>
+                </ul>
+            </li>
+
+            <li style="margin-top: 10px;">
+                <a href="#" class="btn-pro">
+                    <i class="fa-solid fa-bolt"></i> প্রো প্ল্যান
+                </a>
+            </li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        
+        <!-- Topbar -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <div class="menu-btn"><i class="fa-solid fa-bars"></i> ড্যাশবোর্ড</div>
+            </div>
+            <div class="topbar-center">
+                আতিয়াবুল হাবিবুল্লাহ মাদ্রাসা
+            </div>
+            <div class="topbar-right">
+                <button class="icon-btn"><i class="fa-solid fa-rotate-right"></i></button>
+                <button class="icon-btn">
+                    <i class="fa-solid fa-bell"></i>
+                    <span class="badge">2</span>
+                </button>
+                <div class="user-profile">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i> লগ আউট
+                </div>
+            </div>
+        </header>
+
+        <!-- Content Area -->
+        <div class="content-area">
+            
+            <!-- Page Banner -->
+            <div class="page-banner">
+                <div class="banner-info">
+                    <span class="badge-white"><i class="fa-solid fa-book"></i> লাইব্রেরি ও কিতাব খাতা</span>
+                    <h1>বইয়ের ক্যাটাগরি ব্যবস্থাপনা</h1>
+                    <p>সাহিত্য, জ্ঞানভিত্তিক, কল্পকাহিনী, ধর্মীয় ও অন্যান্য বিষয়ের বই ক্যাটাগরি তৈরি ও পরিচালনা করুন।</p>
+                </div>
+                <div class="banner-actions">
+                    <button class="btn-banner"><i class="fa-solid fa-plus"></i> নতুন কিতাব</button>
+                    <button class="btn-banner white"><i class="fa-solid fa-book-open"></i> ক্যাটাগরি</button>
+                    <button class="btn-banner"><i class="fa-solid fa-arrow-up"></i> বই ইস্যু</button>
+                    <button class="btn-banner"><i class="fa-solid fa-list"></i> ইস্যুকৃত বই</button>
+                </div>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p>মোট ক্যাটাগরি</p>
+                        <h3><span class="dot dot-green"></span> ০ টি</h3>
+                    </div>
+                    <div class="stat-icon icon-green"><i class="fa-regular fa-folder-open"></i></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p>সক্রিয় ক্যাটাগরি</p>
+                        <h3><span class="dot dot-blue"></span> ০ টি</h3>
+                    </div>
+                    <div class="stat-icon icon-blue"><i class="fa-solid fa-check-circle"></i></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p>ক্যাটাগরিভুক্ত মোট বই</p>
+                        <h3><span class="dot dot-cyan"></span> ০ টি</h3>
+                    </div>
+                    <div class="stat-icon icon-cyan"><i class="fa-solid fa-book-bookmark"></i></div>
+                </div>
+            </div>
+
+            <!-- Table Section -->
+            <div class="table-card">
+                <div class="table-header">
+                    <div class="table-header-left">
+                        <h2><i class="fa-solid fa-folder-tree"></i> সকল ক্যাটাগরির তালিকা</h2>
+                    </div>
+                    <div class="table-header-right">
+                        <div class="search-box">
+                            <input type="text" placeholder="ক্যাটাগরি খুঁজুন...">
+                        </div>
+                        <button class="btn-add-category"><i class="fa-solid fa-plus"></i> নতুন ক্যাটাগরি</button>
+                    </div>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>ক্যাটাগরির নাম</th>
+                            <th>বিবরণ</th>
+                            <th>সর্বশেষ হালনাগাদ</th>
+                            <th>অবস্থা</th>
+                            <th>কার্যক্রম</th>
+                        </tr>
+                    </thead>
+                </table>
+                <div class="empty-state">
+                    <i class="fa-solid fa-tags"></i>
+                    <p>কোনো ক্যাটাগরি পাওয়া যায়নি</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="main-footer">
+            <div class="footer-left">
+                <i class="fa-solid fa-mosque"></i>
+                <div>
+                    <div>আতিয়াবুল হাবিবুল্লাহ মাদ্রাসা</div>
+                    <div>আতিয়াবুল হাবিবুল্লাহ মাদ্রাসা</div>
+                </div>
+            </div>
+            <div class="footer-center">
+                <span><i class="fa-solid fa-house"></i> ড্যাশবোর্ড</span>
+                <span><i class="fa-solid fa-book"></i> কোর্স/ব্যাচ</span>
+                <span><i class="fa-solid fa-chalkboard-user"></i> শিক্ষকগণ</span>
+                <span><i class="fa-solid fa-chart-line"></i> রিপোর্টসমূহ</span>
+                <span><i class="fa-solid fa-star"></i> মাদ্রাসা</span>
+                <span><i class="fa-solid fa-arrow-up"></i></span>
+            </div>
+        </footer>
+        <div class="footer-bottom">
+            <div>© 2026 শিক্ষা সফটওয়্যার - মাদ্রাসা ম্যানেজমেন্ট সিস্টেম</div>
+            <div style="display:flex; gap:20px; align-items:center;">
+                <span class="system-status"><i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> সিস্টেম স্ট্যাটাস: সক্রিয়</span>
+                <span>Developed by <i class="fa-solid fa-code"></i> Al Emdad IT</span>
+            </div>
+        </div>
+
+    </main>
+
+  <script src="/js/common.js" defer></script>
+</body>
+</html>

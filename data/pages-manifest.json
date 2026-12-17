@@ -1,0 +1,470 @@
+[
+  {
+    "source": "class রুটিন মেনেজমেন্ট.html",
+    "slug": "class-routine",
+    "page": "/pages/class-routine.html",
+    "route": "/class-routine"
+  },
+  {
+    "source": "dashboard1.html",
+    "slug": "dashboard",
+    "page": "/pages/dashboard.html",
+    "route": "/dashboard"
+  },
+  {
+    "source": "dashboard_with_submanu.html",
+    "slug": "dashboard-submenu",
+    "page": "/pages/dashboard-submenu.html",
+    "route": "/dashboard-submenu"
+  },
+  {
+    "source": "homework.html",
+    "slug": "homework",
+    "page": "/pages/homework.html",
+    "route": "/homework"
+  },
+  {
+    "source": "অনলাই ভর্তি.html",
+    "slug": "online-admission",
+    "page": "/pages/online-admission.html",
+    "route": "/online-admission"
+  },
+  {
+    "source": "অনলাইন পেমেন্ট.html",
+    "slug": "online-payment",
+    "page": "/pages/online-payment.html",
+    "route": "/online-payment"
+  },
+  {
+    "source": "অনলাইন ভর্তি  বাতিলকৃত.html",
+    "slug": "online-admission-cancelled",
+    "page": "/pages/online-admission-cancelled.html",
+    "route": "/online-admission-cancelled"
+  },
+  {
+    "source": "অনলাইন ভর্তি আবেদন ব্যবস্থাপনা.html",
+    "slug": "online-admission-manage",
+    "page": "/pages/online-admission-manage.html",
+    "route": "/online-admission-manage"
+  },
+  {
+    "source": "আপনার মাদরাসার ওয়েবসাইট লিংক.html",
+    "slug": "website-link",
+    "page": "/pages/website-link.html",
+    "route": "/website-link"
+  },
+  {
+    "source": "ইনভয়েস তথ্য পূরণ করুন.html",
+    "slug": "invoice-fill",
+    "page": "/pages/invoice-fill.html",
+    "route": "/invoice-fill"
+  },
+  {
+    "source": "ইভেন্ট মডিউল কনফিগারেশ.html",
+    "slug": "events-config",
+    "page": "/pages/events-config.html",
+    "route": "/events-config"
+  },
+  {
+    "source": "ইভেন্ট ম্যানেজমেন্ট ড্যাশবোর্ড.html",
+    "slug": "events-dashboard",
+    "page": "/pages/events-dashboard.html",
+    "route": "/events-dashboard"
+  },
+  {
+    "source": "একক কাস্টম ইনভয়েস তৈরি.html",
+    "slug": "invoice-custom",
+    "page": "/pages/invoice-custom.html",
+    "route": "/invoice-custom"
+  },
+  {
+    "source": "একাডেমিক শিক্ষাবর্ষ ব্যস্থাপনা.html",
+    "slug": "academic-sessions",
+    "page": "/pages/academic-sessions.html",
+    "route": "/academic-sessions"
+  },
+  {
+    "source": "এসএমএস ব্যবস্থাপনা ও অটোমেশন.html",
+    "slug": "sms-management",
+    "page": "/pages/sms-management.html",
+    "route": "/sms-management"
+  },
+  {
+    "source": "কিতাব ইস্যু করুন.html",
+    "slug": "library-issue",
+    "page": "/pages/library-issue.html",
+    "route": "/library-issue"
+  },
+  {
+    "source": "ক্লাশ মেনেজমেন্ট.html",
+    "slug": "class-management",
+    "page": "/pages/class-management.html",
+    "route": "/class-management"
+  },
+  {
+    "source": "ক্লাসের সকল শিক্ষার্থীর মার্কশিট.html",
+    "slug": "class-marksheet",
+    "page": "/pages/class-marksheet.html",
+    "route": "/class-marksheet"
+  },
+  {
+    "source": "গ্রেড ভিত্তিক রেজাল্ট.html",
+    "slug": "grade-result",
+    "page": "/pages/grade-result.html",
+    "route": "/grade-result"
+  },
+  {
+    "source": "চলমান ইস্যু ও ফেরত ব্যবস্থাপনা.html",
+    "slug": "library-issued-list",
+    "page": "/pages/library-issued-list.html",
+    "route": "/library-issued-list"
+  },
+  {
+    "source": "দাতা সদস্য তালিকা.html",
+    "slug": "donor-list",
+    "page": "/pages/donor-list.html",
+    "route": "/donor-list"
+  },
+  {
+    "source": "নতুন ইভেন্ট যোগ করুন.html",
+    "slug": "event-add",
+    "page": "/pages/event-add.html",
+    "route": "/event-add"
+  },
+  {
+    "source": "নতুন শিক্ষক যোগ করুন.html",
+    "slug": "teacher-add",
+    "page": "/pages/teacher-add.html",
+    "route": "/teacher-add"
+  },
+  {
+    "source": "নিবন্ধিত শিক্ষক ও স্টাফ তালিকা.html",
+    "slug": "teacher-staff-list",
+    "page": "/pages/teacher-staff-list.html",
+    "route": "/teacher-staff-list"
+  },
+  {
+    "source": "নোটিফিকেশন ও অ্যালার্ট ব্যবস্থাপনা.html",
+    "slug": "notifications",
+    "page": "/pages/notifications.html",
+    "route": "/notifications"
+  },
+  {
+    "source": "নোটিশ বোর্ড ব্যবস্থাপনা.html",
+    "slug": "notice-board",
+    "page": "/pages/notice-board.html",
+    "route": "/notice-board"
+  },
+  {
+    "source": "পরিক্ষার নম্বর প্রদান.html",
+    "slug": "exam-marks-entry",
+    "page": "/pages/exam-marks-entry.html",
+    "route": "/exam-marks-entry"
+  },
+  {
+    "source": "পরীক্ষা ব্যবস্থাপনা.html",
+    "slug": "exam-management",
+    "page": "/pages/exam-management.html",
+    "route": "/exam-management"
+  },
+  {
+    "source": "পরীক্ষার রেজাল্ট সিট.html",
+    "slug": "exam-result-sheet",
+    "page": "/pages/exam-result-sheet.html",
+    "route": "/exam-result-sheet"
+  },
+  {
+    "source": "পরীক্ষার সময়সূচি.html",
+    "slug": "exam-routine",
+    "page": "/pages/exam-routine.html",
+    "route": "/exam-routine"
+  },
+  {
+    "source": "পরীক্ষার্থী এনরোলমেন্ট.html",
+    "slug": "exam-enrollment",
+    "page": "/pages/exam-enrollment.html",
+    "route": "/exam-enrollment"
+  },
+  {
+    "source": "পাঠ্য নেসাব.html",
+    "slug": "syllabus",
+    "page": "/pages/syllabus.html",
+    "route": "/syllabus"
+  },
+  {
+    "source": "প্রত্যয়ন পত্র তৈরি করুন.html",
+    "slug": "certificate-create",
+    "page": "/pages/certificate-create.html",
+    "route": "/certificate-create"
+  },
+  {
+    "source": "প্রবেশপত্র.html",
+    "slug": "admit-card",
+    "page": "/pages/admit-card.html",
+    "route": "/admit-card"
+  },
+  {
+    "source": "প্রশ্নপত্র ব্যবস্থাপনা.html",
+    "slug": "question-papers",
+    "page": "/pages/question-papers.html",
+    "route": "/question-papers"
+  },
+  {
+    "source": "ফলাফল অনুসন্ধান.html",
+    "slug": "result-search",
+    "page": "/pages/result-search.html",
+    "route": "/result-search"
+  },
+  {
+    "source": "ফি আদায় ও বকেয়া রিপোর্ট.html",
+    "slug": "fee-collection-report",
+    "page": "/pages/fee-collection-report.html",
+    "route": "/fee-collection-report"
+  },
+  {
+    "source": "ফি ধরন ব্যবস্থাপনা.html",
+    "slug": "fee-types",
+    "page": "/pages/fee-types.html",
+    "route": "/fee-types"
+  },
+  {
+    "source": "ফি'র ধরন ব্যবস্থাপনা.html",
+    "slug": "fee-types-2",
+    "page": "/pages/fee-types-2.html",
+    "route": "/fee-types-2"
+  },
+  {
+    "source": "বই ও কিতাব ব্যবস্থাপনা.html",
+    "slug": "library-books",
+    "page": "/pages/library-books.html",
+    "route": "/library-books"
+  },
+  {
+    "source": "বইয়ের ক্যাটাগরি ব্যবস্থাপনা.html",
+    "slug": "library-categories",
+    "page": "/pages/library-categories.html",
+    "route": "/library-categories"
+  },
+  {
+    "source": "বর্তমান সাবস্ক্রিপশন.html",
+    "slug": "subscription",
+    "page": "/pages/subscription.html",
+    "route": "/subscription"
+  },
+  {
+    "source": "বাকয়া ফি তালিকা ও কালেকশন.html",
+    "slug": "due-fees",
+    "page": "/pages/due-fees.html",
+    "route": "/due-fees"
+  },
+  {
+    "source": "বার্ষিক মার্কশিট.html",
+    "slug": "annual-marksheet",
+    "page": "/pages/annual-marksheet.html",
+    "route": "/annual-marksheet"
+  },
+  {
+    "source": "বাল্ক আইডি জেনারেশন.html",
+    "slug": "bulk-id-generation",
+    "page": "/pages/bulk-id-generation.html",
+    "route": "/bulk-id-generation"
+  },
+  {
+    "source": "বিগত পরীক্ষার তথ্য.html",
+    "slug": "past-exam-info",
+    "page": "/pages/past-exam-info.html",
+    "route": "/past-exam-info"
+  },
+  {
+    "source": "বিষয় ও শ্রেনী ব্যবস্থাপনা.html",
+    "slug": "subject-class-management",
+    "page": "/pages/subject-class-management.html",
+    "route": "/subject-class-management"
+  },
+  {
+    "source": "বেফাক বোর্ড ফরম তৈরী.html",
+    "slug": "befaq-board-form",
+    "page": "/pages/befaq-board-form.html",
+    "route": "/befaq-board-form"
+  },
+  {
+    "source": "বোর্ড পরীক্ষা.html",
+    "slug": "board-exam",
+    "page": "/pages/board-exam.html",
+    "route": "/board-exam"
+  },
+  {
+    "source": "বোর্ড ফরম ব্যবস্থাপনা.html",
+    "slug": "board-form-manage",
+    "page": "/pages/board-form-manage.html",
+    "route": "/board-form-manage"
+  },
+  {
+    "source": "ভয়েস এসএমএস.html",
+    "slug": "voice-sms",
+    "page": "/pages/voice-sms.html",
+    "route": "/voice-sms"
+  },
+  {
+    "source": "ভর্তি রেজিস্টেশন খাতা.html",
+    "slug": "admission-register",
+    "page": "/pages/admission-register.html",
+    "route": "/admission-register"
+  },
+  {
+    "source": "মাসিক বাল্ক ইনভয়েস জেনারেট.html",
+    "slug": "invoice-bulk",
+    "page": "/pages/invoice-bulk.html",
+    "route": "/invoice-bulk"
+  },
+  {
+    "source": "মুহাসাবা এন্টি.html",
+    "slug": "muhasaba-entry",
+    "page": "/pages/muhasaba-entry.html",
+    "route": "/muhasaba-entry"
+  },
+  {
+    "source": "মুহাসাবা রিপোর্ট.html",
+    "slug": "muhasaba-report",
+    "page": "/pages/muhasaba-report.html",
+    "route": "/muhasaba-report"
+  },
+  {
+    "source": "রশিদ খুঁজুন.html",
+    "slug": "receipt-search",
+    "page": "/pages/receipt-search.html",
+    "route": "/receipt-search"
+  },
+  {
+    "source": "রেফারেল ড্যাশবোর্ড টাকা উত্তলন.html",
+    "slug": "referral-withdraw",
+    "page": "/pages/referral-withdraw.html",
+    "route": "/referral-withdraw"
+  },
+  {
+    "source": "রেফারেল ড্যাশবোর্ড.html",
+    "slug": "referral-dashboard",
+    "page": "/pages/referral-dashboard.html",
+    "route": "/referral-dashboard"
+  },
+  {
+    "source": "রেফারেল লিষ্ট.html",
+    "slug": "referral-list",
+    "page": "/pages/referral-list.html",
+    "route": "/referral-list"
+  },
+  {
+    "source": "লগইন পেজ.html",
+    "slug": "login",
+    "page": "/pages/login.html",
+    "route": "/login"
+  },
+  {
+    "source": "শিক্ষক ও তাদের বিষয়সমূ.html",
+    "slug": "teacher-subjects",
+    "page": "/pages/teacher-subjects.html",
+    "route": "/teacher-subjects"
+  },
+  {
+    "source": "শিক্ষক বেতন তালিকা.html",
+    "slug": "teacher-salary",
+    "page": "/pages/teacher-salary.html",
+    "route": "/teacher-salary"
+  },
+  {
+    "source": "শিক্ষকদের কাজের ব্যবস্থাপনা.html",
+    "slug": "teacher-tasks",
+    "page": "/pages/teacher-tasks.html",
+    "route": "/teacher-tasks"
+  },
+  {
+    "source": "শিক্ষকদের দৈনিক হাজিরা.html",
+    "slug": "teacher-attendance",
+    "page": "/pages/teacher-attendance.html",
+    "route": "/teacher-attendance"
+  },
+  {
+    "source": "শিক্ষকদের মাসিক কাজের রিপোর্ট.html",
+    "slug": "teacher-monthly-report",
+    "page": "/pages/teacher-monthly-report.html",
+    "route": "/teacher-monthly-report"
+  },
+  {
+    "source": "শিক্ষাথি হাজিরা.html",
+    "slug": "student-attendance",
+    "page": "/pages/student-attendance.html",
+    "route": "/student-attendance"
+  },
+  {
+    "source": "শিক্ষার্থি তালিকা.html",
+    "slug": "page-765a2246",
+    "page": "/pages/page-765a2246.html",
+    "route": "/page-765a2246"
+  },
+  {
+    "source": "শিক্ষার্থি প্রমোশন.html",
+    "slug": "student-promotion",
+    "page": "/pages/student-promotion.html",
+    "route": "/student-promotion"
+  },
+  {
+    "source": "শিক্ষার্থি ভর্তি ফরম পূরন.html",
+    "slug": "student-admission-fill",
+    "page": "/pages/student-admission-fill.html",
+    "route": "/student-admission-fill"
+  },
+  {
+    "source": "শিক্ষার্থি ভর্তি ফরম.html",
+    "slug": "student-admission-form",
+    "page": "/pages/student-admission-form.html",
+    "route": "/student-admission-form"
+  },
+  {
+    "source": "শিক্ষার্থি হাজিরা.html",
+    "slug": "student-attendance-2",
+    "page": "/pages/student-attendance-2.html",
+    "route": "/student-attendance-2"
+  },
+  {
+    "source": "শিক্ষার্থী হাজিরা বই.html",
+    "slug": "student-attendance-book",
+    "page": "/pages/student-attendance-book.html",
+    "route": "/student-attendance-book"
+  },
+  {
+    "source": "শ্রেনী ব্রবস্থাপনা.html",
+    "slug": "class-setup",
+    "page": "/pages/class-setup.html",
+    "route": "/class-setup"
+  },
+  {
+    "source": "সাধারণ ও সিকিউরিটি সেটিংস.html",
+    "slug": "settings",
+    "page": "/pages/settings.html",
+    "route": "/settings"
+  },
+  {
+    "source": "সিট প্ল্যান ও হল ব্যবস্থাপনা.html",
+    "slug": "seat-plan",
+    "page": "/pages/seat-plan.html",
+    "route": "/seat-plan"
+  },
+  {
+    "source": "হাজিরা রিপোর্ট.html",
+    "slug": "attendance-report",
+    "page": "/pages/attendance-report.html",
+    "route": "/attendance-report"
+  },
+  {
+    "source": "হিসাব ব্যবস্থাপনা ও ক্যাশবুক.html",
+    "slug": "accounts-cashbook",
+    "page": "/pages/accounts-cashbook.html",
+    "route": "/accounts-cashbook"
+  },
+  {
+    "source": "হেল্প ডেস্ক.html",
+    "slug": "help-desk",
+    "page": "/pages/help-desk.html",
+    "route": "/help-desk"
+  }
+]

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>সাধারণ ও সিকিউরিটি সেটিংস - জামিয়াতুল মারিফ</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts for Bengali -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/common.css">
+  <link rel="stylesheet" href="/css/pages/settings.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-icon"><i class="fa-solid fa-mosque"></i></div>
+            <div>
+                <h2>ফেনী পাইলট</h2>
+                <p>Admin Panel</p>
+            </div>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-calendar-days"></i> জবাবদিহিতা</div> <i class="fa-solid fa-chevron-right"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-graduation-cap"></i> একাডেমিক</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item active" style="background: rgba(255,255,255,0.05); border-left-color: transparent;"><div class="left-part"><i class="fa-solid fa-clipboard-list"></i> পরীক্ষা ও জবাবদিহিতা</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item active"><div class="left-part"><i class="fa-solid fa-file-lines"></i> বোর্ড পরীক্ষা</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item active"><div class="left-part"><i class="fa-solid fa-user-tie"></i> অনলাইন ভর্তি</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item active"><div class="left-part"><i class="fa-solid fa-book"></i> লাইব্রেরি</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item active" style="margin-top: 10px;"><div class="left-part"><i class="fa-solid fa-chalkboard-user"></i> শিক্ষক ও স্টাফ ব্যবস্থাপনা</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item active"><div class="left-part"><i class="fa-solid fa-wallet"></i> আয়-ব্যয় হিসাব</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item active"><div class="left-part"><i class="fa-solid fa-envelope"></i> ইমেইল ও এসএমএস</div> <i class="fa-solid fa-chevron-down"></i></a>
+
+            <a href="#" class="nav-item active" style="margin-top: 10px;"><div class="left-part"><i class="fa-solid fa-gear"></i> সেটিংস</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <div class="nav-group">
+                <a href="#" class="nav-sub-item active" style="color: #fca5a5;"><i class="fa-solid fa-cog"></i> সাধারণ সেটিংস</a>
+                <a href="#" class="nav-sub-item">সিকিউরিটি সেটিংস</a>
+                <a href="#" class="nav-sub-item">ইমেইল সেটিংস</a>
+                <a href="#" class="nav-sub-item">এসএমএস সেটিংস</a>
+            </div>
+
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-circle-question"></i> হেল্পলাইন ও সাপোর্ট</div> <i class="fa-solid fa-chevron-right"></i></a>
+        </nav>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+        
+        <!-- Top Navbar -->
+        <header class="top-navbar">
+            <h1>জামিয়াতুল মারিফ আল-ইসলামিয়া</h1>
+            <div class="top-actions">
+                <button class="icon-btn"><i class="fa-solid fa-expand"></i></button>
+                <button class="icon-btn" style="position: relative;">
+                    <i class="fa-regular fa-bell"></i>
+                    <span style="position: absolute; top: 0; right: 0; background: red; color: white; font-size: 9px; width: 14px; height: 14px; border-radius: 50%; display: flex; justify-content: center; align-items: center;">4</span>
+                </button>
+                <div class="profile-pill">
+                    <i class="fa-regular fa-circle-user"></i> মোঃ বাবুল
+                </div>
+            </div>
+        </header>
+
+        <!-- Content -->
+        <div class="content-area">
+            
+            <!-- Page Header -->
+            <div class="page-header">
+                <div class="title-area">
+                    <h2><i class="fa-solid fa-cog"></i> সাধারণ ও সিকিউরিটি সেটিংস</h2>
+                </div>
+                <div class="header-buttons">
+                    <button class="btn btn-white"><i class="fa-solid fa-save"></i> সেভ করুন</button>
+                    <button class="btn btn-warning"><i class="fa-solid fa-file-excel"></i> এক্সেল ডাউনলোড</button>
+                </div>
+            </div>
+
+            <!-- Main Grid -->
+            <div class="main-grid">
+                
+                <!-- Left Column -->
+                <div>
+                    <!-- General Settings Panel -->
+                    <div class="panel">
+                        <div class="panel-header green">
+                            <h3><i class="fa-solid fa-sliders"></i> সাধারণ সেটিংস</h3>
+                            <span style="font-size: 10px; color: #047857; background: white; padding: 2px 8px; border-radius: 10px;">সব দেখুন</span>
+                        </div>
+                        <div class="panel-body">
+                            <div class="form-group">
+                                <label>সাইটের নাম <span>*</span></label>
+                                <input type="text" class="form-control" value="জামিয়াতুল মারিফ আল-ইসলামিয়া">
+                            </div>
+                            <div class="form-group">
+                                <label>সাইটের স্লোগান</label>
+                                <input type="text" class="form-control" value="শিক্ষার আলোয় আলোকিত মানুষ গড়ার প্রত্যয়">
+                            </div>
+                            <div class="form-group">
+                                <label>সাইটের লোগো</label>
+                                <div class="file-upload">
+                                    <i class="fa-regular fa-image"></i>
+                                    <div style="text-align: left;">
+                                        <p style="color: var(--text-dark); font-weight: 600;">লোগো আপলোড করুন</p>
+                                        <p>JPG, PNG, GIF (সর্বোচ্চ ২MB)</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="btn-submit green"><i class="fa-solid fa-save"></i> সাধারণ সেটিংস সেভ করুন</button>
+                        </div>
+                    </div>
+
+                    <!-- API Settings Panel -->
+                    <div class="panel">
+                        <div class="panel-header blue">
+                            <h3><i class="fa-solid fa-key"></i> এপিআই সেটিংস</h3>
+                            <span style="font-size: 10px; color: #1d4ed8; background: white; padding: 2px 8px; border-radius: 10px;">সব দেখুন</span>
+                        </div>
+                        <div class="panel-body">
+                            <p style="font-size: 11px; color: var(--text-gray); margin-bottom: 15px;">এখানে আপনার এপিআই কী এবং অন্যান্য সেটিংস পরিবর্তন করতে পারবেন।</p>
+                            <div class="form-group">
+                                <label>এপিআই কী <span>*</span></label>
+                                <input type="text" class="form-control" value="sk_test_51Hxxxxxxxxxxxxxxxxxxxxxxx">
+                            </div>
+                            <button class="btn-submit blue"><i class="fa-solid fa-save"></i> এপিআই সেটিংস সেভ করুন</button>
+                        </div>
+                    </div>
+
+                    <!-- Danger Zone Panel -->
+                    <div class="panel">
+                        <div class="panel-header red">
+                            <h3><i class="fa-solid fa-triangle-exclamation"></i> ডেঞ্জার জোন</h3>
+                            <span style="font-size: 10px; color: #b91c1c; background: white; padding: 2px 8px; border-radius: 10px;">সব দেখুন</span>
+                        </div>
+                        <div class="panel-body">
+                            <p style="font-size: 11px; color: var(--text-gray); margin-bottom: 15px;">সতর্কতা! এই সেটিংসগুলো পরিবর্তন করলে আপনার সিস্টেমে সমস্যা হতে পারে।</p>
+                            <button class="btn-submit red"><i class="fa-solid fa-trash"></i> সব ডেটা মুছে ফেলুন</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div>
+                    <!-- Security Settings Panel -->
+                    <div class="panel">
+                        <div class="panel-header blue">
+                            <h3><i class="fa-solid fa-shield-halved"></i> সিকিউরিটি সেটিংস</h3>
+                            <span style="font-size: 10px; color: #1d4ed8; background: white; padding: 2px 8px; border-radius: 10px;">সব দেখুন</span>
+                        </div>
+                        <div class="panel-body">
+                            <div class="form-group">
+                                <label>পাসওয়ার্ড পলিসি</label>
+                                <select class="form-control">
+                                    <option>কমপ্লেক্স (৮+ অক্ষর, সংখ্যা, বিশেষ চিহ্ন)</option>
+                                </select>
+                            </div>
+                            
+                            <div class="toggle-row">
+                                <span>টু-ফ্যাক্টর অথেন্টিকেশন (2FA)</span>
+                                <label class="switch">
+                                    <input type="checkbox">
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+                            <div class="toggle-row">
+                                <span>লগইন অ্যালার্ট</span>
+                                <label class="switch">
+                                    <input type="checkbox" checked>
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+
+                            <div class="user-info-row">
+                                <div class="info">
+                                    <h4>মোট সেশন</h4>
+                                    <p>বর্তমানে সক্রিয় সেশন</p>
+                                </div>
+                                <span class="badge">0 টি</span>
+                            </div>
+                            <div class="user-info-row">
+                                <div class="info">
+                                    <h4>শেষ লগইন</h4>
+                                    <p>সর্বশেষ লগইনের সময়</p>
+                                </div>
+                                <span class="badge">12/12/2026</span>
+                            </div>
+
+                            <button class="btn-submit blue" style="margin-top: 15px;"><i class="fa-solid fa-unlock"></i> পাসওয়ার্ড পরিবর্তন করুন</button>
+                        </div>
+                    </div>
+
+                    <!-- Email Settings Panel -->
+                    <div class="panel">
+                        <div class="panel-header yellow">
+                            <h3><i class="fa-solid fa-envelope"></i> ইমেইল সেটিংস</h3>
+                            <span style="font-size: 10px; color: #b45309; background: white; padding: 2px 8px; border-radius: 10px;">সব দেখুন</span>
+                        </div>
+                        <div class="panel-body">
+                            <div class="form-group">
+                                <label>ইমেইল প্রোভাইডার <span>*</span></label>
+                                <select class="form-control">
+                                    <option>SMTP</option>
+                                    <option>SendGrid</option>
+                                    <option>Mailgun</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>হোস্ট <span>*</span></label>
+                                <input type="text" class="form-control" placeholder="smtp.example.com">
+                            </div>
+                            <div class="form-group">
+                                <label>পোর্ট <span>*</span></label>
+                                <input type="text" class="form-control" placeholder="587">
+                            </div>
+                            <div class="form-group">
+                                <label>ইউজারনেম <span>*</span></label>
+                                <input type="text" class="form-control" placeholder="user@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label>পাসওয়ার্ড <span>*</span></label>
+                                <input type="password" class="form-control" placeholder="********">
+                            </div>
+                            <button class="btn-submit yellow"><i class="fa-solid fa-save"></i> ইমেইল সেটিংস সেভ করুন</button>
+                        </div>
+                    </div>
+
+                    <!-- Logs Panel -->
+                    <div class="panel">
+                        <div class="panel-header green">
+                            <h3><i class="fa-solid fa-clock-rotate-left"></i> অ্যাক্টিভিটি লগ</h3>
+                            <span style="font-size: 10px; color: #047857; background: white; padding: 2px 8px; border-radius: 10px;">সব দেখুন</span>
+                        </div>
+                        <div class="panel-body">
+                            <ul class="activity-log">
+                                <li><i class="fa-solid fa-circle-check"></i> সিস্টেম আপডেট করা হয়েছে - 12/12/2026</li>
+                                <li><i class="fa-solid fa-circle-check"></i> নতুন ব্যবহারকারী যোগ করা হয়েছে - 12/12/2026</li>
+                                <li><i class="fa-solid fa-circle-check"></i> পাসওয়ার্ড পরিবর্তন করা হয়েছে - 12/12/2026</li>
+                                <li><i class="fa-solid fa-circle-check"></i> লগইন সফল হয়েছে - 12/12/2026</li>
+                                <li><i class="fa-solid fa-circle-check"></i> ডেটাবেস ব্যাকআপ নেওয়া হয়েছে - 12/12/2026</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer -->
+            <footer class="main-footer">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <div class="logo-box"><i class="fa-solid fa-mosque"></i></div>
+                        <div>
+                            <h4>মাদরাসা ম্যানেজমেন্ট সিস্টেম</h4>
+                            <p>জামিয়াতুল মারিফ আল-ইসলামিয়া</p>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <a href="#"><i class="fa-solid fa-table-cells-large"></i> ড্যাশবোর্ড</a>
+                        <a href="#"><i class="fa-solid fa-book-open"></i> একাডেমি সেটিংস</a>
+                        <a href="#"><i class="fa-solid fa-headset"></i> সাপোর্ট</a>
+                        <a href="#"><i class="fa-solid fa-shield-halved"></i> ট্রানজেকশন</a>
+                        <a href="#"><i class="fa-solid fa-crown"></i> প্রিমিয়াম ফিচার</a>
+                        <a href="#" style="background: rgba(255,255,255,0.3); border-radius: 50%; width: 24px; height: 24px; justify-content: center;"><i class="fa-solid fa-arrow-up"></i></a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div>© ২০২৬ সর্বস্বত্ব সংরক্ষিত • মাদরাসা ম্যানেজমেন্ট সিস্টেম</div>
+                    <div class="footer-status">
+                        <div class="status-dot"></div> সিস্টেম সক্রিয়
+                    </div>
+                    <div class="footer-dev">
+                        Developed by <span class="dev-btn"><i class="fa-solid fa-code"></i> AI Emdad IT</span>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+  <script src="/js/common.js" defer></script>
+</body>
+</html>

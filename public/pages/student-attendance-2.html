@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>হাজিরা/শিক্ষক হাজিরা - আবিস্কুল</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts for Bengali -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/common.css">
+  <link rel="stylesheet" href="/css/pages/student-attendance-2.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div>
+                <h2>আবিস্কুল</h2>
+                <p>Admin Panel</p>
+            </div>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-house"></i> ড্যাশবোর্ড</div></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-user-graduate"></i> শিক্ষার্থী একাডেমি</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <div class="nav-group">
+                <a href="#" class="nav-sub-item">ভর্তি তথ্য</a>
+                <a href="#" class="nav-sub-item">শিক্ষার্থী তালিকা</a>
+                <a href="#" class="nav-sub-item active" style="color: #fca5a5;"><i class="fa-solid fa-check-square"></i> হাজিরা</a>
+                <a href="#" class="nav-sub-item">শিক্ষার্থী প্রোফাইল</a>
+                <a href="#" class="nav-sub-item">অভিভাবক তথ্য</a>
+            </div>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-chart-pie"></i> একাডেমি</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-book-open"></i> পাঠ্যক্রম</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-clipboard-list"></i> পরীক্ষা</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-calendar-check"></i> ছুটির দিন</div></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-users"></i> অভিভাবক</div></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-gear"></i> সেটিংস</div></a>
+            
+            <a href="#" class="nav-item" style="margin-top: 10px;"><div class="left-part"><i class="fa-solid fa-chart-line"></i> রিপোর্ট ও এনালিটিক্স</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-money-bill-wave"></i> ফি ও পেমেন্ট</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-file-invoice"></i> একাউন্টিং</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-box"></i> ইনভেন্টরি</div> <i class="fa-solid fa-chevron-down"></i></a>
+
+            <div style="margin-top: 15px;">
+                <a href="#" class="btn-sidebar-action btn-yellow"><i class="fa-solid fa-bolt"></i> নতুন ফি</a>
+                <a href="#" class="btn-sidebar-action btn-red"><i class="fa-solid fa-power-off"></i> লগআউট</a>
+            </div>
+        </nav>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+        
+        <!-- Top Navbar -->
+        <header class="top-navbar">
+            <h1>আবিস্কুল হাজিরা ড্যাশবোর্ড</h1>
+            <div class="top-actions">
+                <button class="icon-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="icon-btn"><i class="fa-regular fa-bell"></i></button>
+                <div class="profile-pill">
+                    <i class="fa-regular fa-circle-user"></i> বাবুল হোসেন
+                </div>
+            </div>
+        </header>
+
+        <!-- Content -->
+        <div class="content-area">
+            
+            <!-- Page Header -->
+            <div class="page-header">
+                <div>
+                    <div class="header-badges">
+                        <span class="badge-light"><i class="fa-solid fa-check-square"></i> হাজিরা সিস্টেম</span>
+                        <span class="badge-yellow">Beta 1.0</span>
+                    </div>
+                    <h2><i class="fa-solid fa-clipboard-user"></i> হাজিরা/শিক্ষক হাজিরা</h2>
+                    <p>শিক্ষার্থীদের প্রতিদিনের উপস্থিতি এবং অনুপস্থিতি এখানে নিবন্ধন করুন।</p>
+                </div>
+                <div class="header-buttons">
+                    <button class="btn btn-warning"><i class="fa-solid fa-clock"></i> রিয়েলটাইম হাজিরা আপডেট</button>
+                    <button class="btn btn-outline-white"><i class="fa-solid fa-chart-pie"></i> পরিসংখ্যান দেখুন</button>
+                    <button class="btn btn-outline-white"><i class="fa-solid fa-clock-rotate-left"></i> আপডেট হিস্ট্রি</button>
+                    <button class="btn btn-white"><i class="fa-solid fa-file-excel"></i> এক্সপোর্ট ডাউনলোড</button>
+                </div>
+            </div>
+
+            <!-- Filter Section -->
+            <div class="filter-section">
+                <div class="filter-group">
+                    <label><i class="fa-solid fa-layer-group"></i> শ্রেণি নির্বাচন <span style="color: var(--red);">*</span></label>
+                    <select>
+                        <option>সকল শ্রেণি</option>
+                        <option>প্রথম শ্রেণি</option>
+                        <option>দ্বিতীয় শ্রেণি</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label><i class="fa-solid fa-calendar-day"></i> একাডেমিক সেশন</label>
+                    <select>
+                        <option>২০২৬ সেশন</option>
+                        <option>২০২৫ সেশন</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label><i class="fa-regular fa-calendar"></i> নির্দিষ্ট তারিখ <span style="color: var(--red);">*</span></label>
+                    <input type="date" value="2026-12-17">
+                </div>
+                <button class="btn-search"><i class="fa-solid fa-magnifying-glass"></i> সার্চ করুন</button>
+            </div>
+
+            <!-- Attendance Table -->
+            <div class="table-container">
+                <div class="table-header">
+                    <div class="table-header-left">
+                        <h3><i class="fa-solid fa-list-check"></i> শিক্ষার্থীদের হাজিরা তালিকা</h3>
+                        <p>মোট ৪৮টি রেকর্ড পাওয়া গেছে</p>
+                    </div>
+                    <div class="table-header-right">
+                        <button class="btn-sm-outline"><i class="fa-solid fa-download"></i> এক্সেল ডাউনলোড</button>
+                        <button class="btn-sm-outline btn-sm-green"><i class="fa-solid fa-check-circle"></i> সবাই উপস্থিত</button>
+                        <button class="btn-sm-outline btn-sm-red"><i class="fa-solid fa-times-circle"></i> সবাই অনুপস্থিত</button>
+                        <button class="btn-sm-outline btn-sm-blue"><i class="fa-solid fa-rotate-left"></i> রিসেট</button>
+                    </div>
+                </div>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ক্রম</th>
+                            <th>শ্রেণি</th>
+                            <th>শিক্ষার্থী নাম</th>
+                            <th class="text-center" style="color: #10b981;"><i class="fa-solid fa-circle-check"></i> উপস্থিত</th>
+                            <th class="text-center" style="color: var(--red);"><i class="fa-solid fa-circle-xmark"></i> অনুপস্থিত</th>
+                            <th class="text-center" style="color: var(--yellow);"><i class="fa-solid fa-clock"></i> দেরি</th>
+                            <th class="text-center" style="color: var(--blue);"><i class="fa-solid fa-plane"></i> ছুটি</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Row 1 -->
+                        <tr>
+                            <td>৮</td>
+                            <td><span class="class-badge">১ম শ্রেণি</span> <br><span style="font-size: 9px; color: var(--text-gray);">প্রথম শাখা</span></td>
+                            <td>
+                                <div class="student-info">
+                                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div>
+                                        <span class="student-name">MDSAK1235</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio green">
+                                    <input type="radio" checked="checked" name="att_1">
+                                    <span class="checkmark"></span>
+                                </label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio red">
+                                    <input type="radio" name="att_1">
+                                    <span class="checkmark"></span>
+                                </label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio yellow">
+                                    <input type="radio" name="att_1">
+                                    <span class="checkmark"></span>
+                                </label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio blue">
+                                    <input type="radio" name="att_1">
+                                    <span class="checkmark"></span>
+                                </label>
+                            </td>
+                        </tr>
+                        <!-- Row 2 -->
+                        <tr>
+                            <td>৯</td>
+                            <td><span class="class-badge">১ম শ্রেণি</span> <br><span style="font-size: 9px; color: var(--text-gray);">প্রথম শাখা</span></td>
+                            <td>
+                                <div class="student-info">
+                                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div>
+                                        <span class="student-name">MDSAK1242</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio green"><input type="radio" checked="checked" name="att_2"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio red"><input type="radio" name="att_2"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio yellow"><input type="radio" name="att_2"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio blue"><input type="radio" name="att_2"><span class="checkmark"></span></label>
+                            </td>
+                        </tr>
+                        <!-- Row 3 -->
+                        <tr>
+                            <td>১০</td>
+                            <td><span class="class-badge">১ম শ্রেণি</span> <br><span style="font-size: 9px; color: var(--text-gray);">প্রথম শাখা</span></td>
+                            <td>
+                                <div class="student-info">
+                                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div>
+                                        <span class="student-name">MDSAK1244</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio green"><input type="radio" checked="checked" name="att_3"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio red"><input type="radio" name="att_3"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio yellow"><input type="radio" name="att_3"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio blue"><input type="radio" name="att_3"><span class="checkmark"></span></label>
+                            </td>
+                        </tr>
+                        <!-- Row 4 -->
+                        <tr>
+                            <td>১১</td>
+                            <td><span class="class-badge">১ম শ্রেণি</span> <br><span style="font-size: 9px; color: var(--text-gray);">প্রথম শাখা</span></td>
+                            <td>
+                                <div class="student-info">
+                                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div>
+                                        <span class="student-name">MDSAK1245</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio green"><input type="radio" checked="checked" name="att_4"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio red"><input type="radio" name="att_4"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio yellow"><input type="radio" name="att_4"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio blue"><input type="radio" name="att_4"><span class="checkmark"></span></label>
+                            </td>
+                        </tr>
+                        <!-- Row 5 -->
+                        <tr>
+                            <td>১২</td>
+                            <td><span class="class-badge">১ম শ্রেণি</span> <br><span style="font-size: 9px; color: var(--text-gray);">প্রথম শাখা</span></td>
+                            <td>
+                                <div class="student-info">
+                                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div>
+                                        <span class="student-name">MDSAK1246</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio green"><input type="radio" checked="checked" name="att_5"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio red"><input type="radio" name="att_5"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio yellow"><input type="radio" name="att_5"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio blue"><input type="radio" name="att_5"><span class="checkmark"></span></label>
+                            </td>
+                        </tr>
+                        <!-- Row 6 -->
+                        <tr>
+                            <td>১৩</td>
+                            <td><span class="class-badge">১ম শ্রেণি</span> <br><span style="font-size: 9px; color: var(--text-gray);">প্রথম শাখা</span></td>
+                            <td>
+                                <div class="student-info">
+                                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div>
+                                        <span class="student-name">MDSAK1247</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio green"><input type="radio" checked="checked" name="att_6"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio red"><input type="radio" name="att_6"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio yellow"><input type="radio" name="att_6"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio blue"><input type="radio" name="att_6"><span class="checkmark"></span></label>
+                            </td>
+                        </tr>
+                        <!-- Row 7 -->
+                        <tr>
+                            <td>২০</td>
+                            <td><span class="class-badge">১ম শ্রেণি</span> <br><span style="font-size: 9px; color: var(--text-gray);">প্রথম শাখা</span></td>
+                            <td>
+                                <div class="student-info">
+                                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div>
+                                        <span class="student-name">MDSAK1248</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio green"><input type="radio" checked="checked" name="att_7"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio red"><input type="radio" name="att_7"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio yellow"><input type="radio" name="att_7"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio blue"><input type="radio" name="att_7"><span class="checkmark"></span></label>
+                            </td>
+                        </tr>
+                        <!-- Row 8 -->
+                        <tr>
+                            <td>৩০</td>
+                            <td><span class="class-badge">১ম শ্রেণি</span> <br><span style="font-size: 9px; color: var(--text-gray);">প্রথম শাখা</span></td>
+                            <td>
+                                <div class="student-info">
+                                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div>
+                                        <span class="student-name">MDSAK1249</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio green"><input type="radio" checked="checked" name="att_8"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio red"><input type="radio" name="att_8"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio yellow"><input type="radio" name="att_8"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio blue"><input type="radio" name="att_8"><span class="checkmark"></span></label>
+                            </td>
+                        </tr>
+                        <!-- Row 9 -->
+                        <tr>
+                            <td>৩৪</td>
+                            <td><span class="class-badge">১ম শ্রেণি</span> <br><span style="font-size: 9px; color: var(--text-gray);">প্রথম শাখা</span></td>
+                            <td>
+                                <div class="student-info">
+                                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div>
+                                        <span class="student-name">MDSAK1250</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio green"><input type="radio" checked="checked" name="att_9"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio red"><input type="radio" name="att_9"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio yellow"><input type="radio" name="att_9"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio blue"><input type="radio" name="att_9"><span class="checkmark"></span></label>
+                            </td>
+                        </tr>
+                         <!-- Row 10 -->
+                         <tr>
+                            <td>৪৪</td>
+                            <td><span class="class-badge">১ম শ্রেণি</span> <br><span style="font-size: 9px; color: var(--text-gray);">প্রথম শাখা</span></td>
+                            <td>
+                                <div class="student-info">
+                                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div>
+                                        <span class="student-name">MDSAK1251</span>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio green"><input type="radio" checked="checked" name="att_10"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio red"><input type="radio" name="att_10"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio yellow"><input type="radio" name="att_10"><span class="checkmark"></span></label>
+                            </td>
+                            <td class="text-center">
+                                <label class="custom-radio blue"><input type="radio" name="att_10"><span class="checkmark"></span></label>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <div class="table-footer">
+                    <p>মোট শিক্ষার্থী: ৪৮ জন</p>
+                    <button class="btn-green-solid" style="padding: 6px 15px; font-size: 12px; border-radius: 5px; border: none; cursor: pointer;"><i class="fa-solid fa-save"></i> হাজিরা সেভ করুন</button>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="main-footer">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <div class="logo-box"><i class="fa-solid fa-mosque"></i></div>
+                        <div>
+                            <h4>মাদরাসা ম্যানেজমেন্ট সিস্টেম</h4>
+                            <p>আমাদের মাদরাসার ডিজিটাল সেবা</p>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <a href="#"><i class="fa-solid fa-table-cells-large"></i> ড্যাশবোর্ড</a>
+                        <a href="#"><i class="fa-solid fa-book-open"></i> একাডেমি সেটিংস</a>
+                        <a href="#"><i class="fa-solid fa-headset"></i> সাপোর্ট</a>
+                        <a href="#"><i class="fa-solid fa-shield-halved"></i> ট্রানজেকশন</a>
+                        <a href="#"><i class="fa-solid fa-crown"></i> প্রিমিয়াম ফিচার</a>
+                        <a href="#" style="background: rgba(255,255,255,0.3); border-radius: 50%; width: 24px; height: 24px; justify-content: center;"><i class="fa-solid fa-arrow-up"></i></a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div>© ২০২৬ সর্বস্বত্ব সংরক্ষিত • মাদরাসা ম্যানেজমেন্ট সিস্টেম</div>
+                    <div class="footer-status">
+                        <div class="status-dot"></div> সিস্টেম সক্রিয়
+                    </div>
+                    <div class="footer-dev">
+                        Developed by <span class="dev-btn"><i class="fa-solid fa-code"></i> AI Emdad IT</span>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+  <script src="/js/common.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আবিস্কুল হাজিরা ড্যাশবোর্ড</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/common.css">
+  <link rel="stylesheet" href="/css/pages/dashboard-submenu.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div>
+                <h2>আবিস্কুল</h2>
+                <p>Admin Panel</p>
+            </div>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="#" class="nav-item active"><i class="fa-solid fa-house"></i> ড্যাশবোর্ড</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-user-graduate"></i> শিক্ষার্থী একাডেমি</a>
+            <div class="nav-group">
+                <a href="#" class="nav-sub-item">ভর্তি তথ্য</a>
+                <a href="#" class="nav-sub-item">শিক্ষার্থী তালিকা</a>
+                <a href="#" class="nav-sub-item">শিক্ষার্থী প্রোফাইল</a>
+            </div>
+            <a href="#" class="nav-item"><i class="fa-solid fa-chart-pie"></i> একাডেমি</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-book-open"></i> পাঠ্যক্রম</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-clipboard-list"></i> পরীক্ষা</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-calendar-check"></i> ছুটির দিন</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-users"></i> অভিভাবক</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-gear"></i> সেটিংস</a>
+            
+            <a href="#" class="nav-item" style="margin-top: 10px;"><i class="fa-solid fa-chart-line"></i> রিপোর্ট ও এনালিটিক্স</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-money-bill-wave"></i> ফি ও পেমেন্ট</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-file-invoice"></i> একাউন্টিং</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-box"></i> ইনভেন্টরি</a>
+
+            <div style="margin-top: 20px;">
+                <a href="#" class="btn-sidebar-action btn-yellow"><i class="fa-solid fa-bolt"></i> নতুন ফি</a>
+                <a href="#" class="btn-sidebar-action btn-red"><i class="fa-solid fa-power-off"></i> লগআউট</a>
+            </div>
+        </nav>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+        
+        <!-- Top Navbar -->
+        <header class="top-navbar">
+            <h1>আবিস্কুল হাজিরা ড্যাশবোর্ড</h1>
+            <div class="top-actions">
+                <button class="icon-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="icon-btn"><i class="fa-regular fa-bell"></i></button>
+                <div class="profile-pill">
+                    <i class="fa-regular fa-circle-user"></i> বাবুল হোসেন
+                </div>
+            </div>
+        </header>
+
+        <!-- Content -->
+        <div class="content-area">
+            
+            <!-- Welcome Section -->
+            <div class="welcome-text">
+                <div>
+                    <h2>শুভ অপরাহ্ন, আসসালামু আলাইকুম Admin!</h2>
+                    <p><i class="fa-regular fa-calendar"></i> বৃহস্পতিবার, ১২ জুন, ২০২৫</p>
+                </div>
+                <div class="time-badge">
+                    <i class="fa-regular fa-clock"></i> ০৪:৩৫:০৮ PM
+                </div>
+            </div>
+
+            <!-- Profile Card -->
+            <div class="profile-card">
+                <div class="pc-header">
+                    <h3><i class="fa-solid fa-building"></i> তামীরুল মিল্লাত কামিল মাদ্রাসা <span class="badge-outline">EIIN: 123456</span></h3>
+                </div>
+                
+                <div style="display: flex; gap: 20px; align-items: flex-start;">
+                    <div class="pc-logo">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div style="flex-grow: 1;">
+                        <div class="pc-badges">
+                            <span class="badge-green"><i class="fa-solid fa-check-circle"></i> অনুমোদিত একাডেমি</span>
+                            <span class="badge-light"><i class="fa-solid fa-graduation-cap"></i> কামিল</span>
+                            <span class="badge-light"><i class="fa-solid fa-users"></i> শিক্ষার্থী: ৭০০ জন</span>
+                            <span class="badge-light"><i class="fa-regular fa-calendar-alt"></i> মেয়াদ: ০৬ Oct, 2027</span>
+                        </div>
+                        <div class="pc-footer">
+                            <span><i class="fa-solid fa-circle-exclamation"></i> আপনার একাডেমির প্যাকেজের মেয়াদ শেষ হবে ০৬ অক্টোবর ২০২৭</span>
+                            <button class="btn-green-sm">রিনিউ করুন</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="floating-shield">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <h3 class="section-title"><i class="fa-solid fa-link"></i> দ্রুত এক্সেস ও শর্টকাট</h3>
+            <div class="quick-links">
+                <div class="ql-card">
+                    <div class="ql-icon green"><i class="fa-solid fa-file-invoice"></i></div>
+                    <div class="ql-text">
+                        <h4>ফি কালেকশন</h4>
+                        <p>শিক্ষার্থীদের ফি আদায়</p>
+                    </div>
+                </div>
+                <div class="ql-card">
+                    <div class="ql-icon blue"><i class="fa-solid fa-user-plus"></i></div>
+                    <div class="ql-text">
+                        <h4>ভর্তি ফরম</h4>
+                        <p>নতুন ভর্তি প্রক্রিয়া</p>
+                    </div>
+                </div>
+                <div class="ql-card">
+                    <div class="ql-icon green"><i class="fa-solid fa-chart-line"></i></div>
+                    <div class="ql-text">
+                        <h4>আয়ের রিপোর্ট</h4>
+                        <p>মাসিক আয়ের হিসাব</p>
+                    </div>
+                </div>
+                <div class="ql-card">
+                    <div class="ql-icon yellow"><i class="fa-solid fa-file-alt"></i></div>
+                    <div class="ql-text">
+                        <h4>পরীক্ষার রুটিন</h4>
+                        <p>পরীক্ষার সময়সূচি</p>
+                    </div>
+                </div>
+                <div class="ql-card">
+                    <div class="ql-icon purple"><i class="fa-solid fa-book"></i></div>
+                    <div class="ql-text">
+                        <h4>AI ক্লাস রুটিন</h4>
+                        <p>স্মার্ট রুটিন ম্যানেজমেন্ট</p>
+                    </div>
+                </div>
+                <div class="ql-card">
+                    <div class="ql-icon green"><i class="fa-solid fa-clipboard-list"></i></div>
+                    <div class="ql-text">
+                        <h4>উপস্থিতি সিস্টেম</h4>
+                        <p>দৈনিক হাজিরা</p>
+                    </div>
+                </div>
+                <div class="ql-card">
+                    <div class="ql-icon red"><i class="fa-solid fa-money-bill-transfer"></i></div>
+                    <div class="ql-text">
+                        <h4>বেতন বিলম্ব</h4>
+                        <p>বকেয়া বেতন তালিকা</p>
+                    </div>
+                </div>
+                <div class="ql-card">
+                    <div class="ql-icon blue"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div class="ql-text">
+                        <h4>ট্রান্সফার সার্টিফিকেট</h4>
+                        <p>TC তৈরি করুন</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Student Stats -->
+            <h3 class="section-title"><i class="fa-solid fa-users"></i> শিক্ষার্থী ও একাডেমিক পরিসংখ্যান</h3>
+            <div class="stats-row">
+                <div class="stat-card green">
+                    <i class="fa-solid fa-user-graduate"></i>
+                    <div>
+                        <h3>362</h3>
+                        <p>মোট শিক্ষার্থী</p>
+                    </div>
+                </div>
+                <div class="stat-card teal">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <div>
+                        <h3>231</h3>
+                        <p>ছাত্রী সংখ্যা</p>
+                    </div>
+                </div>
+                <div class="stat-card dark">
+                    <i class="fa-solid fa-chalkboard-teacher"></i>
+                    <div>
+                        <h3>0</h3>
+                        <p>শিক্ষক সংখ্যা</p>
+                    </div>
+                </div>
+                <div class="stat-card blue">
+                    <i class="fa-solid fa-user-shield"></i>
+                    <div>
+                        <h3>0</h3>
+                        <p>কর্মচারী সংখ্যা</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Staff Stats -->
+            <h3 class="section-title"><i class="fa-solid fa-user-tie"></i> শিক্ষক ও স্টাফ পরিসংখ্যান</h3>
+            <div class="stats-row" style="grid-template-columns: repeat(3, 1fr);">
+                <div class="stat-card blue">
+                    <i class="fa-solid fa-user-check"></i>
+                    <div>
+                        <h3>3</h3>
+                        <p>মোট স্টাফ</p>
+                    </div>
+                </div>
+                <div class="stat-card teal">
+                    <i class="fa-solid fa-user-clock"></i>
+                    <div>
+                        <h3>3</h3>
+                        <p>উপস্থিত স্টাফ</p>
+                    </div>
+                </div>
+                <div class="stat-card dark">
+                    <i class="fa-solid fa-user-xmark"></i>
+                    <div>
+                        <h3>0</h3>
+                        <p>অনুপস্থিত স্টাফ</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Panels -->
+            <div class="two-col-grid">
+                
+                <!-- Left Panel -->
+                <div class="panel">
+                    <div class="panel-header">
+                        <h3><i class="fa-solid fa-calendar-check" style="color: var(--primary-green);"></i> চলতি মাসের হাজিরা ও ফি পরিশোধ স্ট্যাটাস</h3>
+                        <span class="badge-outline" style="color: var(--text-gray); border-color: var(--border-color);">রিয়েল-টাইম আপডেট</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="progress-tabs">
+                            <div class="ptab">
+                                <h4>২৩১</h4>
+                                <p>মোট শিক্ষার্থী</p>
+                            </div>
+                            <div class="ptab active-green">
+                                <h4><i class="fa-solid fa-circle-check"></i> ১০</h4>
+                                <p>উপস্থিতি</p>
+                            </div>
+                            <div class="ptab active-blue">
+                                <h4>১১</h4>
+                                <p>অনুপস্থিত</p>
+                            </div>
+                        </div>
+
+                        <h4 style="font-size: 11px; margin-bottom: 10px; color: var(--text-gray);">শ্রেণিভিত্তিক হাজিরা ও ফি পরিশোধ</h4>
+                        
+                        <div class="prog-list">
+                            <!-- Item 1 -->
+                            <div class="prog-item">
+                                <div class="prog-info">
+                                    <strong>প্রথম শ্রেণি (ক)</strong>
+                                    <div class="prog-action">
+                                        <span class="badge-pill pill-green"><i class="fa-solid fa-check"></i> ৫ জন (৮০%)</span>
+                                        <span class="badge-pill pill-red"><i class="fa-solid fa-xmark"></i> ৫ জন (২০%)</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-fill bg-green" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                            <!-- Item 2 -->
+                            <div class="prog-item">
+                                <div class="prog-info">
+                                    <strong>প্রথম শ্রেণি (খ)</strong>
+                                    <div class="prog-action">
+                                        <span class="badge-pill pill-green"><i class="fa-solid fa-check"></i> ৫ জন (৭০%)</span>
+                                        <span class="badge-pill pill-red"><i class="fa-solid fa-xmark"></i> ৫ জন (৩০%)</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-fill bg-green" style="width: 70%;"></div>
+                                </div>
+                            </div>
+                            <!-- Item 3 -->
+                            <div class="prog-item">
+                                <div class="prog-info">
+                                    <strong>প্রথম শ্রেণি (গ)</strong>
+                                    <div class="prog-action">
+                                        <span class="badge-pill pill-green"><i class="fa-solid fa-check"></i> ৫ জন (৬০%)</span>
+                                        <span class="badge-pill pill-red"><i class="fa-solid fa-xmark"></i> ৫ জন (৪০%)</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-fill bg-green" style="width: 60%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Panel -->
+                <div class="panel">
+                    <div class="panel-header">
+                        <h3><i class="fa-solid fa-clipboard-check" style="color: var(--primary-green);"></i> শিক্ষকদের হাজিরা</h3>
+                        <span class="badge-outline" style="color: var(--text-gray); border-color: var(--border-color);">আজকের আপডেট</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="progress-tabs">
+                            <div class="ptab">
+                                <h4>0</h4>
+                                <p>মোট শিক্ষক</p>
+                            </div>
+                            <div class="ptab active-green">
+                                <h4><i class="fa-solid fa-circle-check"></i> 0</h4>
+                                <p>উপস্থিত</p>
+                            </div>
+                            <div class="ptab" style="background: #fef2f2; border-color: #fecaca; color: #dc2626;">
+                                <h4><i class="fa-solid fa-circle-xmark"></i> 0</h4>
+                                <p>অনুপস্থিত</p>
+                            </div>
+                        </div>
+
+                        <h4 style="font-size: 11px; margin-bottom: 10px; color: var(--text-gray);">শিক্ষকদের হাজিরা ও ফি পরিশোধ</h4>
+
+                        <div class="prog-list">
+                            <!-- T-Item 1 -->
+                            <div class="prog-item">
+                                <div class="prog-info">
+                                    <strong>মাওলানা হাসান আলী</strong>
+                                    <div class="prog-action">
+                                        <span class="badge-pill pill-green"><i class="fa-solid fa-check"></i> ১০০%</span>
+                                        <span class="badge-pill pill-green"><i class="fa-solid fa-check"></i> ১০০%</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-fill bg-green" style="width: 100%;"></div>
+                                </div>
+                            </div>
+                            <!-- T-Item 2 -->
+                            <div class="prog-item">
+                                <div class="prog-info">
+                                    <strong>মাওলানা হাসান আলী</strong>
+                                    <div class="prog-action">
+                                        <span class="badge-pill pill-green"><i class="fa-solid fa-check"></i> ১০০%</span>
+                                        <span class="badge-pill pill-red"><i class="fa-solid fa-xmark"></i> ০%</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-fill bg-green" style="width: 100%;"></div>
+                                </div>
+                            </div>
+                            <!-- T-Item 3 -->
+                            <div class="prog-item">
+                                <div class="prog-info">
+                                    <strong>মাওলানা হাসান আলী</strong>
+                                    <div class="prog-action">
+                                        <span class="badge-pill pill-green"><i class="fa-solid fa-check"></i> ১০০%</span>
+                                        <span class="badge-pill pill-green"><i class="fa-solid fa-check"></i> ১০০%</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-fill bg-green" style="width: 100%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+  <script src="/js/common.js" defer></script>
+</body>
+</html>

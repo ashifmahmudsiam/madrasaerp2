@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বিষয় ও গ্রেড ব্যবস্থাপনা - আবিস্কুল</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts for Bengali -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/common.css">
+  <link rel="stylesheet" href="/css/pages/subject-class-management.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div>
+                <h2>আবিস্কুল</h2>
+                <p>Admin Panel</p>
+            </div>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-house"></i> ড্যাশবোর্ড</div></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-user-graduate"></i> শিক্ষার্থী একাডেমি</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-chart-pie"></i> একাডেমি</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item active"><div class="left-part"><i class="fa-solid fa-book-open"></i> পাঠ্যক্রম</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <div class="nav-group">
+                <a href="#" class="nav-sub-item active" style="color: #fca5a5;"><i class="fa-solid fa-list"></i> বিষয় তালিকা</a>
+                <a href="#" class="nav-sub-item">সিলেবাস</a>
+                <a href="#" class="nav-sub-item">রুটিন</a>
+                <a href="#" class="nav-sub-item">ক্লাস রুটিন</a>
+                <a href="#" class="nav-sub-item">শিক্ষক তালিকা</a>
+                <a href="#" class="nav-sub-item">অ্যাসাইনমেন্ট</a>
+                <a href="#" class="nav-sub-item">শিক্ষা উপকরণ</a>
+                <a href="#" class="nav-sub-item">হোমওয়ার্ক</a>
+                <a href="#" class="nav-sub-item">ক্লাস লাইব্রেরি</a>
+            </div>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-clipboard-list"></i> পরীক্ষা</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-calendar-check"></i> ছুটির দিন</div></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-users"></i> অভিভাবক</div></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-gear"></i> সেটিংস</div></a>
+            
+            <a href="#" class="nav-item" style="margin-top: 10px;"><div class="left-part"><i class="fa-solid fa-chart-line"></i> রিপোর্ট ও এনালিটিক্স</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-money-bill-wave"></i> ফি ও পেমেন্ট</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-file-invoice"></i> একাউন্টিং</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-box"></i> ইনভেন্টরি</div> <i class="fa-solid fa-chevron-down"></i></a>
+
+            <div style="margin-top: 15px;">
+                <a href="#" class="btn-sidebar-action btn-yellow"><i class="fa-solid fa-bolt"></i> নতুন ফি</a>
+                <a href="#" class="btn-sidebar-action btn-red"><i class="fa-solid fa-power-off"></i> লগআউট</a>
+            </div>
+        </nav>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+        
+        <!-- Top Navbar -->
+        <header class="top-navbar">
+            <h1>আবিস্কুল হাজিরা ড্যাশবোর্ড</h1>
+            <div class="top-actions">
+                <button class="icon-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="icon-btn"><i class="fa-regular fa-bell"></i></button>
+                <div class="profile-pill">
+                    <i class="fa-regular fa-circle-user"></i> বাবুল হোসেন
+                </div>
+            </div>
+        </header>
+
+        <!-- Content -->
+        <div class="content-area">
+            
+            <!-- Page Header -->
+            <div class="page-header">
+                <div>
+                    <h2><i class="fa-solid fa-book"></i> বিষয় ও গ্রেড ব্যবস্থাপনা</h2>
+                </div>
+                <div class="header-buttons">
+                    <button class="btn btn-white"><i class="fa-solid fa-print"></i> প্রিন্ট করুন</button>
+                    <button class="btn btn-white"><i class="fa-solid fa-file-excel"></i> এক্সেল ডাউনলোড</button>
+                    <button class="btn btn-warning"><i class="fa-solid fa-plus"></i> নতুন বিষয় যোগ করুন</button>
+                </div>
+            </div>
+
+            <!-- Main Grid -->
+            <div class="main-grid">
+                
+                <!-- Left Panel: Form -->
+                <div class="panel">
+                    <div class="panel-header">
+                        <h3><i class="fa-solid fa-plus-circle"></i> নতুন বিষয় যোগ করুন</h3>
+                    </div>
+                    <div class="panel-body">
+                        <form>
+                            <div class="form-group">
+                                <label>বিষয়ের নাম (বাংলা) <span>*</span></label>
+                                <input type="text" class="form-control" placeholder="যেমন: বাংলা, ইংরেজি">
+                            </div>
+                            
+                            <div class="grid-2">
+                                <div class="form-group">
+                                    <label>পূর্ণমান <span>*</span></label>
+                                    <input type="number" class="form-control" value="100">
+                                </div>
+                                <div class="form-group">
+                                    <label>পাস মার্ক <span>*</span></label>
+                                    <input type="number" class="form-control" value="33">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>শ্রেণি নির্বাচন করুন</label>
+                                <select class="form-control">
+                                    <option>-- সকল শ্রেণি --</option>
+                                    <option>প্রথম</option>
+                                    <option>দ্বিতীয়</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>গ্রেডিং স্কেল নির্বাচন করুন <span>*</span></label>
+                                <textarea class="form-control" readonly>
+সাধারণ গ্রেডিং স্কেল
+প্রথম শ্রেণি (৮০-১০০)
+প্রথম শ্রেণি (৭০-৭৯)
+প্রথম শ্রেণি (৬০-৬৯)
+প্রথম শ্রেণি (৫০-৫৯)
+প্রথম শ্রেণি (৪০-৪৯)
+প্রথম শ্রেণি (৩৩-৩৯)
+ফেল (০-৩২)
+                                </textarea>
+                            </div>
+
+                            <button type="button" class="btn-submit"><i class="fa-solid fa-save"></i> বিষয় সেভ করুন</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Right Panel: List -->
+                <div class="panel">
+                    <div class="panel-header" style="background: #ecfdf5; border-bottom-color: #a7f3d0;">
+                        <h3 style="color: var(--primary-green);"><i class="fa-solid fa-list"></i> সকল বিষয়ের তালিকা</h3>
+                        <span style="font-size: 11px; color: var(--text-gray);">মোট ৪৪ টি বিষয়</span>
+                    </div>
+                    <div class="panel-body" style="padding: 10px;">
+                        
+                        <!-- Filter Row -->
+                        <div class="filter-row">
+                            <select class="form-control">
+                                <option>-- সকল বিষয় নির্বাচন --</option>
+                            </select>
+                            <select class="form-control">
+                                <option>-- সকল গ্রেড --</option>
+                            </select>
+                            <button class="btn-search-green"><i class="fa-solid fa-search"></i> সার্চ</button>
+                            <button class="btn-reset-white"><i class="fa-solid fa-rotate-left"></i></button>
+                        </div>
+
+                        <div style="overflow-x: auto;">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>#</th>
+                                        <th>বিষয়ের নাম</th>
+                                        <th>শ্রেণি</th>
+                                        <th>পূর্ণমান</th>
+                                        <th>পাস মার্ক</th>
+                                        <th>গ্রেড পয়েন্ট</th>
+                                        <th>বিবরণ</th>
+                                        <th>একশন</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Row 1 -->
+                                    <tr>
+                                        <td>১</td>
+                                        <td>
+                                            <div class="student-info">
+                                                <div class="avatar"><i class="fa-solid fa-book"></i></div>
+                                                <span style="font-weight: 600;">আকাইদ ও ফিকহ</span>
+                                            </div>
+                                        </td>
+                                        <td>প্রথম</td>
+                                        <td>100.00</td>
+                                        <td><span class="badge-pill yellow">33.00</span></td>
+                                        <td><span class="badge-pill blue">প্রথম শ্রেণি (৮০-১০০)</span></td>
+                                        <td></td>
+                                        <td>
+                                            <div class="action-btns">
+                                                <button class="btn-icon yellow"><i class="fa-solid fa-pen"></i></button>
+                                                <button class="btn-icon red"><i class="fa-solid fa-trash"></i></button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <!-- Row 2 -->
+                                    <tr>
+                                        <td>২</td>
+                                        <td>
+                                            <div class="student-info">
+                                                <div class="avatar"><i class="fa-solid fa-book"></i></div>
+                                                <span style="font-weight: 600;">আল কুরআন মাজীদ</span>
+                                            </div>
+                                        </td>
+                                        <td>প্রথম</td>
+                                        <td>100.00</td>
+                                        <td><span class="badge-pill yellow">33.00</span></td>
+                                        <td><span class="badge-pill blue">প্রথম শ্রেণি (৮০-১০০)</span></td>
+                                        <td></td>
+                                        <td>
+                                            <div class="action-btns">
+                                                <button class="btn-icon yellow"><i class="fa-solid fa-pen"></i></button>
+                                                <button class="btn-icon red"><i class="fa-solid fa-trash"></i></button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <!-- Row 3 -->
+                                    <tr>
+                                        <td>৩</td>
+                                        <td>
+                                            <div class="student-info">
+                                                <div class="avatar"><i class="fa-solid fa-book"></i></div>
+                                                <span style="font-weight: 600;">আরবি সাহিত্য</span>
+                                            </div>
+                                        </td>
+                                        <td>প্রথম</td>
+                                        <td>100.00</td>
+                                        <td><span class="badge-pill yellow">33.00</span></td>
+                                        <td><span class="badge-pill blue">প্রথম শ্রেণি (৮০-১০০)</span></td>
+                                        <td></td>
+                                        <td>
+                                            <div class="action-btns">
+                                                <button class="btn-icon yellow"><i class="fa-solid fa-pen"></i></button>
+                                                <button class="btn-icon red"><i class="fa-solid fa-trash"></i></button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <!-- Row 4 -->
+                                    <tr>
+                                        <td>৪</td>
+                                        <td>
+                                            <div class="student-info">
+                                                <div class="avatar"><i class="fa-solid fa-book"></i></div>
+                                                <span style="font-weight: 600;">বাংলা</span>
+                                            </div>
+                                        </td>
+                                        <td>প্রথম</td>
+                                        <td>100.00</td>
+                                        <td><span class="badge-pill yellow">33.00</span></td>
+                                        <td><span class="badge-pill blue">প্রথম শ্রেণি (৮০-১০০)</span></td>
+                                        <td></td>
+                                        <td>
+                                            <div class="action-btns">
+                                                <button class="btn-icon yellow"><i class="fa-solid fa-pen"></i></button>
+                                                <button class="btn-icon red"><i class="fa-solid fa-trash"></i></button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <!-- Row 5 -->
+                                    <tr>
+                                        <td>৫</td>
+                                        <td>
+                                            <div class="student-info">
+                                                <div class="avatar"><i class="fa-solid fa-book"></i></div>
+                                                <span style="font-weight: 600;">ইংরেজি</span>
+                                            </div>
+                                        </td>
+                                        <td>প্রথম</td>
+                                        <td>100.00</td>
+                                        <td><span class="badge-pill yellow">33.00</span></td>
+                                        <td><span class="badge-pill blue">প্রথম শ্রেণি (৮০-১০০)</span></td>
+                                        <td></td>
+                                        <td>
+                                            <div class="action-btns">
+                                                <button class="btn-icon yellow"><i class="fa-solid fa-pen"></i></button>
+                                                <button class="btn-icon red"><i class="fa-solid fa-trash"></i></button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <!-- Row 6 -->
+                                    <tr>
+                                        <td>৬</td>
+                                        <td>
+                                            <div class="student-info">
+                                                <div class="avatar"><i class="fa-solid fa-book"></i></div>
+                                                <span style="font-weight: 600;">গণিত</span>
+                                            </div>
+                                        </td>
+                                        <td>প্রথম</td>
+                                        <td>100.00</td>
+                                        <td><span class="badge-pill yellow">33.00</span></td>
+                                        <td><span class="badge-pill blue">প্রথম শ্রেণি (৮০-১০০)</span></td>
+                                        <td></td>
+                                        <td>
+                                            <div class="action-btns">
+                                                <button class="btn-icon yellow"><i class="fa-solid fa-pen"></i></button>
+                                                <button class="btn-icon red"><i class="fa-solid fa-trash"></i></button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <!-- Row 7 -->
+                                    <tr>
+                                        <td>৭</td>
+                                        <td>
+                                            <div class="student-info">
+                                                <div class="avatar"><i class="fa-solid fa-book"></i></div>
+                                                <span style="font-weight: 600;">বিজ্ঞান</span>
+                                            </div>
+                                        </td>
+                                        <td>প্রথম</td>
+                                        <td>100.00</td>
+                                        <td><span class="badge-pill yellow">33.00</span></td>
+                                        <td><span class="badge-pill blue">প্রথম শ্রেণি (৮০-১০০)</span></td>
+                                        <td></td>
+                                        <td>
+                                            <div class="action-btns">
+                                                <button class="btn-icon yellow"><i class="fa-solid fa-pen"></i></button>
+                                                <button class="btn-icon red"><i class="fa-solid fa-trash"></i></button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Info Footer inside Panel -->
+                        <div class="info-footer">
+                            <span><i class="fa-solid fa-circle-info"></i> সকল বিষয়ের তথ্য সঠিকভাবে যাচাই করে নিন।</span>
+                            <button class="btn-submit" style="width: auto; padding: 6px 15px; margin: 0; font-size: 12px;"><i class="fa-solid fa-save"></i> সবগুলো সেভ করুন</button>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Global Footer -->
+            <footer class="main-footer">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <div class="logo-box"><i class="fa-solid fa-mosque"></i></div>
+                        <div>
+                            <h4>মাদরাসা ম্যানেজমেন্ট সিস্টেম</h4>
+                            <p>আমাদের মাদরাসার ডিজিটাল সেবা</p>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <a href="#"><i class="fa-solid fa-table-cells-large"></i> ড্যাশবোর্ড</a>
+                        <a href="#"><i class="fa-solid fa-book-open"></i> একাডেমি সেটিংস</a>
+                        <a href="#"><i class="fa-solid fa-headset"></i> সাপোর্ট</a>
+                        <a href="#"><i class="fa-solid fa-shield-halved"></i> ট্রানজেকশন</a>
+                        <a href="#"><i class="fa-solid fa-crown"></i> প্রিমিয়াম ফিচার</a>
+                        <a href="#" style="background: rgba(255,255,255,0.3); border-radius: 50%; width: 24px; height: 24px; justify-content: center;"><i class="fa-solid fa-arrow-up"></i></a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div>© ২০২৬ সর্বস্বত্ব সংরক্ষিত • মাদরাসা ম্যানেজমেন্ট সিস্টেম</div>
+                    <div class="footer-status">
+                        <div class="status-dot"></div> সিস্টেম সক্রিয়
+                    </div>
+                    <div class="footer-dev">
+                        Developed by <span class="dev-btn"><i class="fa-solid fa-code"></i> AI Emdad IT</span>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+  <script src="/js/common.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Hind Siliguri', sans-serif;
+        }
+
+        body {
+            background-color: #0c6c4c; /* Dark Green Background */
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Background Decorative Shapes */
+        .bg-shape-1 {
+            position: absolute;
+            top: -100px;
+            left: -100px;
+            width: 400px;
+            height: 400px;
+            background-color: rgba(255, 255, 255, 0.03);
+            border-radius: 50%;
+        }
+
+        .bg-shape-2 {
+            position: absolute;
+            bottom: -150px;
+            right: -50px;
+            width: 500px;
+            height: 500px;
+            background-color: rgba(255, 255, 255, 0.03);
+            border-radius: 50%;
+        }
+
+        /* Login Card Container */
+        .login-container {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 420px;
+            padding: 40px 35px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            position: relative;
+            z-index: 10;
+            text-align: center;
+        }
+
+        /* Logo Section */
+        .logo-section {
+            margin-bottom: 25px;
+        }
+
+        .logo-img {
+            width: 70px;
+            height: 70px;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Using an SVG or FontAwesome icon to simulate the logo */
+        .logo-img i {
+            font-size: 60px;
+            color: #b58d3d;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+        }
+
+        .logo-section h1 {
+            font-size: 22px;
+            font-weight: 700;
+            color: #2d3748;
+            margin-bottom: 4px;
+        }
+
+        .logo-section p {
+            font-size: 12px;
+            color: #718096;
+        }
+
+        /* Form Styles */
+        .form-group {
+            text-align: left;
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            color: #4a5568;
+            margin-bottom: 6px;
+        }
+
+        .input-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .input-icon {
+            position: absolute;
+            left: 12px;
+            color: #059669; /* Green Icon */
+            font-size: 14px;
+        }
+        
+        .input-icon.right {
+            left: auto;
+            right: 12px;
+            color: #a0aec0;
+            cursor: pointer;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 10px 12px 10px 35px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 14px;
+            color: #2d3748;
+            outline: none;
+            transition: 0.2s;
+        }
+
+        .form-control:focus {
+            border-color: #059669;
+            box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.1);
+        }
+        
+        .form-control::placeholder {
+            color: #a0aec0;
+        }
+
+        /* Options Row (Remember me & QR) */
+        .options-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            font-size: 12px;
+        }
+
+        .remember-me {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: #4a5568;
+            cursor: pointer;
+        }
+
+        .remember-me input[type="checkbox"] {
+            accent-color: #059669;
+            width: 14px;
+            height: 14px;
+            cursor: pointer;
+        }
+
+        .qr-login {
+            color: #059669;
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            transition: 0.2s;
+        }
+
+        .qr-login:hover {
+            color: #047857;
+        }
+
+        /* Login Button */
+        .btn-login {
+            width: 100%;
+            background-color: #0c6c4c; /* Dark Green Button */
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 6px;
+            font-family: inherit;
+            font-weight: 600;
+            font-size: 15px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: 0.2s;
+            margin-bottom: 25px;
+        }
+
+        .btn-login:hover {
+            background-color: #09553c;
+        }
+
+        /* Links */
+        .register-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            font-size: 13px;
+            color: #4a5568;
+            text-decoration: none;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+        
+        .register-link:hover {
+            color: #0c6c4c;
+        }
+
+        .bottom-text {
+            font-size: 12px;
+            color: #4a5568;
+            margin-bottom: 25px;
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .bottom-text a {
+            color: #059669;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .bottom-text a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer Links */
+        .card-footer {
+            border-top: 1px solid #e2e8f0;
+            padding-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            font-size: 12px;
+            color: #718096;
+        }
+
+        .card-footer a {
+            color: #718096;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            transition: 0.2s;
+        }
+
+        .card-footer a:hover {
+            color: #0c6c4c;
+        }
+
+        /* Install App Button (Right Side) */
+        .install-app-btn {
+            position: fixed;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: #0a4d36;
+            color: white;
+            padding: 15px 8px;
+            border-radius: 8px 0 0 8px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            font-size: 11px;
+            font-weight: 500;
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+            box-shadow: -2px 0 10px rgba(0,0,0,0.2);
+            transition: 0.2s;
+            z-index: 20;
+        }
+        
+        .install-app-btn:hover {
+            background-color: #063726;
+        }
+
+        .install-app-btn i {
+            writing-mode: horizontal-tb;
+            font-size: 16px;
+            transform: rotate(90deg); /* Adjust icon rotation for vertical text */
+        }

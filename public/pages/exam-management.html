@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>পরীক্ষা ব্যবস্থাপনা - জামিয়াতুল মারিফ</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts for Bengali -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/common.css">
+  <link rel="stylesheet" href="/css/pages/exam-management.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-icon"><i class="fa-solid fa-mosque"></i></div>
+            <div>
+                <h2>ফেনী পাইলট</h2>
+                <p>Admin Panel</p>
+            </div>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-house"></i> ড্যাশবোর্ড</div></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-user-graduate"></i> শিক্ষার্থী ব্যবস্থাপনা</div> <i class="fa-solid fa-chevron-right"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-calendar-days"></i> জবাবদিহিতা</div> <i class="fa-solid fa-chevron-right"></i></a>
+            <a href="#" class="nav-item active"><div class="left-part"><i class="fa-solid fa-graduation-cap"></i> একাডেমিক</div> <i class="fa-solid fa-chevron-down"></i></a>
+            
+            <a href="#" class="nav-item active" style="background: rgba(255,255,255,0.05); border-left-color: transparent;"><div class="left-part"><i class="fa-solid fa-clipboard-list"></i> পরীক্ষা ও জবাবদিহিতা</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <div class="nav-group">
+                <a href="#" class="nav-sub-item active" style="color: #fca5a5;"><i class="fa-solid fa-file-invoice"></i> পরীক্ষা ব্যবস্থাপনা</a>
+                <a href="#" class="nav-sub-item">শ্রেণিভিত্তিক অ্যাসাইনমেন্ট</a>
+                <a href="#" class="nav-sub-item">প্রশ্নপত্র সম্পর্কিত</a>
+                <a href="#" class="nav-sub-item">সিট প্লান</a>
+                <a href="#" class="nav-sub-item">প্রশ্নপত্র</a>
+                <a href="#" class="nav-sub-item">রেজাল্ট সিট</a>
+                <a href="#" class="nav-sub-item">র্যাংকিং</a>
+                <a href="#" class="nav-sub-item">বার্ষিক পরীক্ষা</a>
+                <a href="#" class="nav-sub-item">টেস্ট পরীক্ষা</a>
+                <a href="#" class="nav-sub-item">প্রশ্ন তৈরি</a>
+                <a href="#" class="nav-sub-item">প্রশ্ন ব্যাংক</a>
+            </div>
+
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-file-lines"></i> বোর্ড পরীক্ষা</div> <i class="fa-solid fa-chevron-right"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-user-tie"></i> অনলাইন ভর্তি</div> <i class="fa-solid fa-chevron-right"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-book"></i> লাইব্রেরি</div> <i class="fa-solid fa-chevron-right"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-chalkboard-user"></i> শিক্ষক ও স্টাফ ব্যবস্থাপনা</div> <i class="fa-solid fa-chevron-right"></i></a>
+            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-envelope"></i> ইমেইল ও এসএমএস ব্যবস্থাপনা</div> <i class="fa-solid fa-chevron-right"></i></a>
+        </nav>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+        
+        <!-- Top Navbar -->
+        <header class="top-navbar">
+            <h1>জামিয়াতুল মারিফ আল-ইসলামিয়া</h1>
+            <div class="top-actions">
+                <button class="icon-btn"><i class="fa-solid fa-expand"></i></button>
+                <button class="icon-btn" style="position: relative;">
+                    <i class="fa-regular fa-bell"></i>
+                    <span style="position: absolute; top: 0; right: 0; background: red; color: white; font-size: 9px; width: 14px; height: 14px; border-radius: 50%; display: flex; justify-content: center; align-items: center;">4</span>
+                </button>
+                <div class="profile-pill">
+                    <i class="fa-regular fa-circle-user"></i> মোঃ বাবুল
+                </div>
+            </div>
+        </header>
+
+        <!-- Content -->
+        <div class="content-area">
+            
+            <!-- Page Header -->
+            <div class="page-header">
+                <div class="title-area">
+                    <div class="top-badges">
+                        <span class="badge-yellow"><i class="fa-solid fa-bolt"></i> পরীক্ষা ও জবাবদিহিতা ক্লাব</span>
+                    </div>
+                    <h2><i class="fa-solid fa-file-signature"></i> পরীক্ষা ব্যবস্থাপনা</h2>
+                    <p>নতুন পরীক্ষা তৈরি, বিষয় কনফিগারেশন, খাতায়ন প্রস্তুত এবং বার্ষিক পরীক্ষার হিসাবপত্র দেখুন।</p>
+                </div>
+                <div class="header-buttons">
+                    <button class="btn btn-warning"><i class="fa-solid fa-plus"></i> নতুন খাতা</button>
+                    <button class="btn btn-outline-white"><i class="fa-solid fa-file-excel"></i> খাতায়ন ডাউনলোড</button>
+                </div>
+            </div>
+
+            <!-- Main Grid -->
+            <div class="main-grid">
+                
+                <!-- Left Panel: Form -->
+                <div class="panel">
+                    <div class="panel-header">
+                        <h3><i class="fa-solid fa-plus-circle"></i> নতুন পরীক্ষা তৈরি করুন</h3>
+                    </div>
+                    <div class="panel-body">
+                        <form>
+                            <div class="form-group">
+                                <label>শিক্ষাবর্ষ <span>*</span></label>
+                                <select class="form-control">
+                                    <option>২০২৬-২৭ ইং / 1449-৪৮ হি: (চলতি)</option>
+                                    <option>২০২৫-২৬ ইং / 1448-৪৭ হি:</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>পরীক্ষার ধরন <span>*</span></label>
+                                <select class="form-control">
+                                    <option>-- ধরন নির্বাচন করুন --</option>
+                                    <option>প্রথম সাময়িক</option>
+                                    <option>বার্ষিক</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>পরীক্ষার নাম <span>*</span></label>
+                                <input type="text" class="form-control" placeholder="যেমন: বার্ষিক পরীক্ষা">
+                            </div>
+
+                            <div class="grid-2">
+                                <div class="form-group">
+                                    <label>প্রথম নম্বর (নির্বাচন)</label>
+                                    <input type="number" class="form-control" value="0">
+                                </div>
+                                <div class="form-group">
+                                    <label>অনুপস্থিত শিক্ষার্থীর প্রাপ্ত নম্বর</label>
+                                    <select class="form-control">
+                                        <option>অনুপস্থিত ও স্থগিত থাকবে (ডিফল্ট)</option>
+                                        <option>০</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <p class="form-hint" style="margin-bottom: 15px;">সব বিষয়ের প্রশ্নপত্রের অন্তর্ভুক্ত, খাতায়ন হিসাব এবং সময় ব্যবধান অনুযায়ী কার্যক্রম শুরু করুন।</p>
+
+                            <div style="font-size: 12px; font-weight: 600; margin-bottom: 10px;">প্রকাশনা ও প্রেরণ নির্দেশনা (শুধু প্রযোজ্য ক্ষেত্রে)</div>
+                            
+                            <div class="toggle-row">
+                                <span><i class="fa-solid fa-eye" style="color: var(--blue); margin-right: 5px;"></i> প্রকাশ করুন</span>
+                                <label class="switch">
+                                    <input type="checkbox" checked>
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+                            
+                            <div class="toggle-row">
+                                <span><i class="fa-solid fa-cloud-arrow-up" style="color: var(--blue); margin-right: 5px;"></i> রুটিন অনুযায়ী সময়সূচী প্রকাশ</span>
+                                <label class="switch">
+                                    <input type="checkbox" checked>
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+
+                            <div class="toggle-row">
+                                <span><i class="fa-solid fa-sitemap" style="color: var(--blue); margin-right: 5px;"></i> নিকাশন সময়সূচী তৈরি করুন</span>
+                                <label class="switch">
+                                    <input type="checkbox" checked>
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+
+                            <button type="button" class="btn-submit-green"><i class="fa-solid fa-rotate-right"></i> তৈরি করুন</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Right Side Panels -->
+                <div>
+                    <!-- Top Result Cards -->
+                    <div class="panel" style="margin-bottom: 20px;">
+                        <div class="panel-header">
+                            <h3><i class="fa-solid fa-file-invoice"></i> পাবলিক রেজাল্ট শীট ম্যানেজমেন্ট</h3>
+                        </div>
+                        <div class="panel-body" style="padding: 15px;">
+                            <div class="result-cards-grid">
+                                <div class="result-card">
+                                    <div class="icon-box"><i class="fa-solid fa-rotate-left"></i></div>
+                                    <div class="text-box">
+                                        <h4>রুটিন আপডেট দিয়ে পাবলিক রেজাল্ট শীট</h4>
+                                        <p>অফলাইন থাকলেও পূর্বের রুটিনের ভিত্তিতে ডেটা সিঙ্ক করে শিক্ষার্থীদের রেজাল্ট শীট আপডেট করবে।</p>
+                                    </div>
+                                </div>
+                                <div class="result-card">
+                                    <div class="icon-box"><i class="fa-solid fa-toggle-on"></i></div>
+                                    <div class="text-box">
+                                        <h4>নিকাশন নম্বর দিয়ে পাবলিক রেজাল্ট শীট</h4>
+                                        <p>অফলাইন থাকলেও শিক্ষার্থীদের রুটিনের ভিত্তিতে ডেটা সিঙ্ক করে শিক্ষার্থীদের রেজাল্ট শীট আপডেট করবে।</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Table -->
+                    <div class="panel" style="flex-grow: 1;">
+                        <div class="panel-header" style="border-bottom: none; padding-bottom: 0;">
+                            <h3><i class="fa-solid fa-list"></i> সকল পরীক্ষার তালিকা</h3>
+                        </div>
+                        
+                        <div class="table-tools">
+                            <div class="search-input">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                                <input type="text" placeholder="পরীক্ষা খুঁজুন...">
+                            </div>
+                        </div>
+
+                        <div class="panel-body" style="padding: 0;">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>পরীক্ষার নাম</th>
+                                        <th>শ্রেণি</th>
+                                        <th>শিক্ষাবর্ষ</th>
+                                        <th>ধরন</th>
+                                        <th style="text-align: right;">অ্যাকশন</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Row 1 -->
+                                    <tr>
+                                        <td>
+                                            <div class="exam-info">
+                                                <strong>১ম সাময়িক পরীক্ষা</strong>
+                                                <span><i class="fa-solid fa-circle-check" style="color: #10b981;"></i> প্রকাশিত</span>
+                                            </div>
+                                        </td>
+                                        <td>সকল</td>
+                                        <td><span class="badge-pill gray">২০২৬-২৭ ইং / 1449-৪৮ হি:</span></td>
+                                        <td>সাময়িক পরীক্ষা</td>
+                                        <td>
+                                            <div class="action-btns" style="justify-content: flex-end;">
+                                                <button class="btn-sm yellow"><i class="fa-solid fa-eye-slash"></i> অপ্রকাশিত করুন</button>
+                                                <button class="btn-sm green"><i class="fa-solid fa-plus"></i> বিষয় যোগান</button>
+                                                <button class="btn-sm blue"><i class="fa-solid fa-plus"></i> নম্বর যোগান</button>
+                                                <button class="btn-sm blue"><i class="fa-solid fa-pen"></i> এডিট</button>
+                                                <button class="btn-sm red"><i class="fa-solid fa-trash"></i> ডিলিট</button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer -->
+            <footer class="main-footer">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <div class="logo-box"><i class="fa-solid fa-mosque"></i></div>
+                        <div>
+                            <h4>মাদরাসা ম্যানেজমেন্ট সিস্টেম</h4>
+                            <p>জামিয়াতুল মারিফ আল-ইসলামিয়া</p>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <a href="#"><i class="fa-solid fa-table-cells-large"></i> ড্যাশবোর্ড</a>
+                        <a href="#"><i class="fa-solid fa-book-open"></i> একাডেমি সেটিংস</a>
+                        <a href="#"><i class="fa-solid fa-headset"></i> সাপোর্ট</a>
+                        <a href="#"><i class="fa-solid fa-shield-halved"></i> ট্রানজেকশন</a>
+                        <a href="#"><i class="fa-solid fa-crown"></i> প্রিমিয়াম ফিচার</a>
+                        <a href="#" style="background: rgba(255,255,255,0.3); border-radius: 50%; width: 24px; height: 24px; justify-content: center;"><i class="fa-solid fa-arrow-up"></i></a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div>© ২০২৬ সর্বস্বত্ব সংরক্ষিত • মাদরাসা ম্যানেজমেন্ট সিস্টেম</div>
+                    <div class="footer-status">
+                        <div class="status-dot"></div> সিস্টেম সক্রিয়
+                    </div>
+                    <div class="footer-dev">
+                        Developed by <span class="dev-btn"><i class="fa-solid fa-code"></i> AI Emdad IT</span>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+  <script src="/js/common.js" defer></script>
+</body>
+</html>

@@ -125,6 +125,8 @@ const resources = [
 ];
 resources.forEach(name => app.use('/api/' + name, crud(name)));
 
+app.get('/api/health', (req,res)=>res.json({ok:true,service:'madrasaerp2'}));
+
 // dashboard summary
 app.get('/api/dashboard/summary', (req, res) => {
   const students = readData('students', []);

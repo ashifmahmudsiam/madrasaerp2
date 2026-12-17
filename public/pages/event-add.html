@@ -24,7 +24,7 @@
         </div>
 
         <ul class="sidebar-menu">
-            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-house"></i> ড্যাশবোর্ড</span></a></li>
+            <li><a href="/dashboard"><span class="left-icon"><i class="fa-solid fa-house"></i> ড্যাশবোর্ড</span></a></li>
             <li><a href="#"><span class="left-icon"><i class="fa-solid fa-chalkboard-user"></i> শিক্ষার্থী ব্যবস্থাপনা</span> <i class="fa-solid fa-chevron-right"></i></a></li>
             <li><a href="#"><span class="left-icon"><i class="fa-solid fa-clipboard-list"></i> চাইবোর্ড</span> <i class="fa-solid fa-chevron-right"></i></a></li>
             <li><a href="#"><span class="left-icon"><i class="fa-solid fa-book"></i> একাডেমিক</span> <i class="fa-solid fa-chevron-right"></i></a></li>
@@ -35,22 +35,22 @@
             <li><a href="#"><span class="left-icon"><i class="fa-solid fa-chart-line"></i> ফি ও বেতন ব্যবস্থাপনা</span> <i class="fa-solid fa-chevron-right"></i></a></li>
             <li><a href="#"><span class="left-icon"><i class="fa-regular fa-calendar-check"></i> ছাড়-বাড় হিসাব</span> <i class="fa-solid fa-chevron-right"></i></a></li>
             <li><a href="#"><span class="left-icon"><i class="fa-solid fa-graduation-cap"></i> এসএসসি পরীক্ষার্থী</span> <i class="fa-solid fa-chevron-right"></i></a></li>
-            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-robot"></i> অ্যাপ্লিকেশন সেটিংস</span> <i class="fa-solid fa-chevron-right"></i></a></li>
-            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-gear"></i> সেটিংস</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="/settings"><span class="left-icon"><i class="fa-solid fa-robot"></i> অ্যাপ্লিকেশন সেটিংস</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="/settings"><span class="left-icon"><i class="fa-solid fa-gear"></i> সেটিংস</span> <i class="fa-solid fa-chevron-right"></i></a></li>
             <li><a href="#"><span class="left-icon"><i class="fa-solid fa-share-nodes"></i> রেফারেল ও অ্যাফিলিয়েট</span> <i class="fa-solid fa-chevron-right"></i></a></li>
-            <li><a href="#"><span class="left-icon"><i class="fa-solid fa-server"></i> সাইটের সেটিংস</span> <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="/settings"><span class="left-icon"><i class="fa-solid fa-server"></i> সাইটের সেটিংস</span> <i class="fa-solid fa-chevron-right"></i></a></li>
             <li><a href="#"><span class="left-icon"><i class="fa-solid fa-headset"></i> সাপোর্ট সেন্টার</span> <i class="fa-solid fa-chevron-right"></i></a></li>
             
             <!-- Active Menu Item -->
             <li>
-                <a href="#" class="active" style="background-color: rgba(255,255,255,0.05);">
+                <a href="/events-dashboard" class="active" style="background-color: rgba(255,255,255,0.05);">
                     <span class="left-icon"><i class="fa-regular fa-calendar-days"></i> ইভেন্ট ম্যানেজমেন্ট</span> 
                     <i class="fa-solid fa-chevron-down"></i>
                 </a>
                 <ul class="submenu">
                     <li><a href="#">সব ইভেন্ট</a></li>
-                    <li><a href="#" class="active-sub">নতুন ইভেন্ট</a></li>
-                    <li><a href="#">ইভেন্ট সেটিংস</a></li>
+                    <li><a href="/event-add" class="active-sub">নতুন ইভেন্ট</a></li>
+                    <li><a href="/settings">ইভেন্ট সেটিংস</a></li>
                 </ul>
             </li>
 
@@ -297,5 +297,6 @@
     </main>
 
   <script src="/js/common.js" defer></script>
+  <script src="/js/page-wiring.js" defer></script>
 </body>
 </html>

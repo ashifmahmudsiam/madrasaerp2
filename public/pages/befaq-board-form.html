@@ -24,27 +24,27 @@
         </div>
 
         <nav class="nav-menu">
-            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-house"></i> ড্যাশবোর্ড</div></a>
+            <a href="/dashboard" class="nav-item"><div class="left-part"><i class="fa-solid fa-house"></i> ড্যাশবোর্ড</div></a>
             <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-user-graduate"></i> শিক্ষার্থী ব্যবস্থাপনা</div> <i class="fa-solid fa-chevron-right"></i></a>
             <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-calendar-days"></i> জবাবদিহিতা</div> <i class="fa-solid fa-chevron-right"></i></a>
             <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-graduation-cap"></i> একাডেমিক</div> <i class="fa-solid fa-chevron-down"></i></a>
             
             <a href="#" class="nav-item active" style="background: rgba(255,255,255,0.05); border-left-color: transparent;"><div class="left-part"><i class="fa-solid fa-clipboard-list"></i> পরীক্ষা ও জবাবদিহিতা</div> <i class="fa-solid fa-chevron-down"></i></a>
             
-            <a href="#" class="nav-item active"><div class="left-part"><i class="fa-solid fa-file-lines"></i> বোর্ড পরীক্ষা</div> <i class="fa-solid fa-chevron-down"></i></a>
+            <a href="/board-exam" class="nav-item active"><div class="left-part"><i class="fa-solid fa-file-lines"></i> বোর্ড পরীক্ষা</div> <i class="fa-solid fa-chevron-down"></i></a>
             <div class="nav-group">
-                <a href="#" class="nav-sub-item">বোর্ড পরীক্ষা কনফিগারেশন</a>
-                <a href="#" class="nav-sub-item">বিগত পরীক্ষার তথ্য</a>
+                <a href="/board-exam" class="nav-sub-item">বোর্ড পরীক্ষা কনফিগারেশন</a>
+                <a href="/past-exam-info" class="nav-sub-item">বিগত পরীক্ষার তথ্য</a>
                 <a href="#" class="nav-sub-item active" style="color: #fca5a5;"><i class="fa-solid fa-file-invoice"></i> বেফাক ফরম তৈরি</a>
                 <a href="#" class="nav-sub-item">ফলাফল এন্ট্রি/সম্পাদনা</a>
             </div>
 
-            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-user-tie"></i> অনলাইন ভর্তি</div> <i class="fa-solid fa-chevron-right"></i></a>
+            <a href="/online-admission" class="nav-item"><div class="left-part"><i class="fa-solid fa-user-tie"></i> অনলাইন ভর্তি</div> <i class="fa-solid fa-chevron-right"></i></a>
             <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-book"></i> লাইব্রেরি</div> <i class="fa-solid fa-chevron-right"></i></a>
-            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-chalkboard-user"></i> শিক্ষক ও স্টাফ ব্যবস্থাপনা</div> <i class="fa-solid fa-chevron-right"></i></a>
-            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-envelope"></i> ইমেইল ও এসএমএস ব্যবস্থাপনা</div> <i class="fa-solid fa-chevron-right"></i></a>
+            <a href="/teacher-staff-list" class="nav-item"><div class="left-part"><i class="fa-solid fa-chalkboard-user"></i> শিক্ষক ও স্টাফ ব্যবস্থাপনা</div> <i class="fa-solid fa-chevron-right"></i></a>
+            <a href="/sms-management" class="nav-item"><div class="left-part"><i class="fa-solid fa-envelope"></i> ইমেইল ও এসএমএস ব্যবস্থাপনা</div> <i class="fa-solid fa-chevron-right"></i></a>
             <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-money-bill-wave"></i> একাউন্টস ও ফিন্যান্স</div> <i class="fa-solid fa-chevron-right"></i></a>
-            <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-gear"></i> সেটিংস</div> <i class="fa-solid fa-chevron-right"></i></a>
+            <a href="/settings" class="nav-item"><div class="left-part"><i class="fa-solid fa-gear"></i> সেটিংস</div> <i class="fa-solid fa-chevron-right"></i></a>
             <a href="#" class="nav-item"><div class="left-part"><i class="fa-solid fa-circle-question"></i> হেল্পলাইন ও সাপোর্ট</div> <i class="fa-solid fa-chevron-right"></i></a>
         </nav>
     </aside>
@@ -123,8 +123,8 @@
                         </div>
                     </div>
                     <div class="footer-links">
-                        <a href="#"><i class="fa-solid fa-table-cells-large"></i> ড্যাশবোর্ড</a>
-                        <a href="#"><i class="fa-solid fa-book-open"></i> একাডেমি সেটিংস</a>
+                        <a href="/dashboard"><i class="fa-solid fa-table-cells-large"></i> ড্যাশবোর্ড</a>
+                        <a href="/settings"><i class="fa-solid fa-book-open"></i> একাডেমি সেটিংস</a>
                         <a href="#"><i class="fa-solid fa-headset"></i> সাপোর্ট</a>
                         <a href="#"><i class="fa-solid fa-shield-halved"></i> ট্রানজেকশন</a>
                         <a href="#"><i class="fa-solid fa-crown"></i> প্রিমিয়াম ফিচার</a>
@@ -146,5 +146,6 @@
     </div>
 
   <script src="/js/common.js" defer></script>
+  <script src="/js/page-wiring.js" defer></script>
 </body>
 </html>

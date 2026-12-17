@@ -44,15 +44,60 @@
     return el.placeholder || el.getAttribute('aria-label') || '';
   }
 
+  const CANON = [
+    ['name', /নাম|name|student|শিক্ষার্থী|teacher|শিক্ষক|দাতার নাম|কর্মচারী/],
+    ['fatherName', /পিতার নাম|father/],
+    ['motherName', /মাতার নাম|mother/],
+    ['class', /শ্রেণী|শ্রেনী|ক্লাস|class|jamāt|জামাত/],
+    ['section', /শাখা|section|বিভাগ/],
+    ['roll', /রোল|roll/],
+    ['phone', /মোবাইল|ফোন|phone|mobile/],
+    ['email', /ইমেইল|email/],
+    ['address', /ঠিকানা|address/],
+    ['date', /তারিখ|date/],
+    ['amount', /পরিমাণ|টাকা|amount|ফি|বেতন|salary/],
+    ['status', /স্ট্যাটাস|status|অবস্থা/],
+    ['subject', /বিষয়|subject/],
+    ['designation', /পদবি|designation/],
+    ['session', /সেশন|session|শিক্ষাবর্ষ|year/],
+    ['title', /শিরোনাম|title|বিষয়বস্তু/],
+    ['description', /বিবরণ|description|নোট|note|মন্তব্য/],
+    ['due', /বকেয়া|due|বাকি/],
+    ['total', /মোট|total/],
+    ['idNo', /আইডি|id no|student id|ছাত্র আইডি/],
+    ['guardian', /অভিভাবক|guardian/],
+    ['gender', /লিঙ্গ|gender/],
+    ['blood', /রক্ত|blood/],
+    ['time', /সময়|time/],
+    ['room', /কক্ষ|room|হল/],
+    ['book', /বই|book|কিতাব/],
+    ['category', /ক্যাটাগরি|category|ধরন|type/],
+    ['month', /মাস|month/],
+    ['invoice', /ইনভয়েস|invoice/],
+    ['receipt', /রশিদ|receipt/],
+  ];
+  function canonicalKey(label) {
+    const t = norm(label);
+    for (const [k, re] of CANON) { if (re.test(t)) return k; }
+    return t;
+  }
+
   function collectForm(form) {
     const data = {};
     qa('input,select,textarea', form).forEach(el => {
       if (el.type === 'submit' || el.type === 'button') return;
-      const key = fieldKey(el);
-      if (!key) return;
-      if (el.type === 'checkbox') data[key] = el.checked;
-      else if (el.type === 'radio') { if (el.checked) data[key] = el.value; }
-      else data[key] = el.value;
+      const raw = fieldKey(el);
+      if (!raw) return;
+      const key = canonicalKey(raw) || raw;
+      let value;
+      if (el.type === 'checkbox') value = el.checked;
+      else if (el.type === 'radio') { if (!el.checked) return; value = el.value; }
+      else value = el.value;
+      // don't overwrite a non-empty canonical value with empty
+      if (data[key] !== undefined && data[key] !== '' && (value === '' || value === false)) return;
+      data[key] = value;
+      // also keep original if different
+      if (raw !== key && data[raw] === undefined) data[raw] = value;
     });
     return data;
   }

@@ -35,6 +35,48 @@ function nextId(list) {
   return list.reduce((m, x) => Math.max(m, Number(x.id) || 0), 0) + 1;
 }
 
+const CANON_MAP = [
+  ['name', /নাম|name|student|শিক্ষার্থী|teacher|শিক্ষক|দাতার নাম/],
+  ['fatherName', /পিতার নাম|father/],
+  ['motherName', /মাতার নাম|mother/],
+  ['class', /শ্রেণী|শ্রেনী|ক্লাস|class|জামাত/],
+  ['section', /শাখা|section|বিভাগ/],
+  ['roll', /রোল|roll/],
+  ['phone', /মোবাইল|ফোন|phone|mobile/],
+  ['email', /ইমেইল|email/],
+  ['address', /ঠিকানা|address/],
+  ['date', /তারিখ|date/],
+  ['amount', /পরিমাণ|টাকা|amount|ফি|বেতন|salary/],
+  ['status', /স্ট্যাটাস|status|অবস্থা/],
+  ['subject', /বিষয়|subject/],
+  ['designation', /পদবি|designation/],
+  ['session', /সেশন|session|শিক্ষাবর্ষ|year/],
+  ['title', /শিরোনাম|title/],
+  ['description', /বিবরণ|description|নোট|note|মন্তব্য/],
+  ['due', /বকেয়া|due|বাকি/],
+  ['total', /মোট|total/],
+  ['idNo', /আইডি|id no|student id/],
+  ['guardian', /অভিভাবক|guardian/],
+  ['time', /সময়|time/],
+  ['room', /কক্ষ|room|হল/],
+  ['category', /ক্যাটাগরি|category|ধরন|type/],
+  ['month', /মাস|month/],
+];
+function normalizeBody(body) {
+  if (!body || typeof body !== 'object') return body;
+  const out = { ...body };
+  for (const [k, v] of Object.entries(body)) {
+    if (['id','createdAt','updatedAt','_page'].includes(k)) continue;
+    for (const [canon, re] of CANON_MAP) {
+      if (re.test(k)) {
+        if (out[canon] === undefined || out[canon] === '' ) out[canon] = v;
+        break;
+      }
+    }
+  }
+  return out;
+}
+
 // --- auth ---
 const DEFAULT_USER = { username: 'admin', password: 'admin', name: 'এডমিন', role: 'admin' };
 
@@ -90,7 +132,8 @@ function crud(resource, defaults = []) {
   });
   r.post('/', (req, res) => {
     const items = readData(resource, defaults);
-    const item = { id: nextId(items), ...req.body, createdAt: new Date().toISOString() };
+    const body = normalizeBody(req.body || {});
+    const item = { id: nextId(items), ...body, createdAt: new Date().toISOString() };
     items.push(item);
     writeData(resource, items);
     res.status(201).json({ ok: true, item });
@@ -99,7 +142,8 @@ function crud(resource, defaults = []) {
     const items = readData(resource, defaults);
     const idx = items.findIndex(x => String(x.id) === String(req.params.id));
     if (idx === -1) return res.status(404).json({ ok: false, message: 'Not found' });
-    items[idx] = { ...items[idx], ...req.body, id: items[idx].id, updatedAt: new Date().toISOString() };
+    const body = normalizeBody(req.body || {});
+    items[idx] = { ...items[idx], ...body, id: items[idx].id, updatedAt: new Date().toISOString() };
     writeData(resource, items);
     res.json({ ok: true, item: items[idx] });
   });
